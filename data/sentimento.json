@@ -1,28 +1,28 @@
 {
- "atualizado": "2026-11-29T04:38:11+00:00",
+ "atualizado": "2026-11-29T07:06:24+00:00",
  "origem": "noticias.json",
  "metodo": "média de pontuações por palavras-chave; sinal informativo, não previsão",
- "quantidade": 10,
- "media": 0.0,
+ "quantidade": 60,
+ "media": -0.117,
  "por_classe": {
   "cripto": {
-   "quantidade": 0,
-   "media": 0.0
+   "quantidade": 22,
+   "media": -0.182
   },
   "moedas": {
-   "quantidade": 0,
-   "media": 0.0
+   "quantidade": 11,
+   "media": -0.273
   },
   "imobiliario": {
    "quantidade": 0,
    "media": 0.0
   },
   "exterior": {
-   "quantidade": 0,
+   "quantidade": 2,
    "media": 0.0
   },
   "acoes": {
-   "quantidade": 10,
+   "quantidade": 28,
    "media": 0.0
   }
  },
