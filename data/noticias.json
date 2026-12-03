@@ -1,29 +1,76 @@
 {
- "atualizado": "2026-12-02T19:10:49+00:00",
+ "atualizado": "2026-12-03T15:40:14+00:00",
  "destaque": {
-  "titulo": "Ouro fecha em alta limitada por dólar forte e perspectiva de aumento dos juros pelo Fed - UOL Economia",
-  "fonte": "UOL Economia",
-  "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0pCZ1VXdmNyTkYyS2J1bm5aQ0JBVkxWNEQtZFU3T0k0Z0hzWUVOay1Da0lsWlJBU3IzVWg5MmsxMER5X3dkRS10eDdxaVh0azB0X21lWVEwZkdRM2xVbWoxZy1PTTh4bnh5SGdUQ1F4U0xvMHI4c2lpNW55Y2RfcjAwOG0wcGRtbkJCUG1ENEdOdXo5RGxaWGtyWElLZDJteUQwVWF2VWc5aEYycnZVbFZsaHlnbFVOMmdyeWdYV0RmWExOMmJuSFBtSElnMGsyNUNocktiQk4xbHF6VmI0d09GOW9kVFJkZjFWQQ?oc=5",
-  "data": "2026-12-02T18:50+00:00",
-  "sentimento": 1.0,
+  "titulo": "Bitcoin despenca mais de 14% após alerta dos EUA sobre riscos da IA à criptografia - 40graus.com.br",
+  "fonte": "40graus.com.br",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5cDR3OXVNM1RKTk8xSkd2S0pNVjVNTGk3VHBtSk5xR3VxNlFpenNLbFFhLXkzYld5VFFPR2ZZbXFaZWozY2p5V3IwWUQ4TC1CQjNOZ1pDQ2w3UDQzLUhnMjZBVzVHcUtmRmt3TlRRWVo4UzduNnV0SUdRa1JPcUE?oc=5",
+  "data": "2026-12-03T14:56+00:00",
+  "sentimento": -1.0,
   "classes": [
-   "moedas",
-   "exterior"
+   "cripto"
   ],
-  "impacto": 7.95,
-  "cobertura": 1,
+  "impacto": 12.26,
+  "cobertura": 4,
   "motivos": [
-   "palavras de alto impacto: juros, fed, dólar",
-   "sentimento positivo (+1.00)",
+   "tema coberto por 4 veículos",
+   "palavras de alto impacto: bitcoin",
+   "sentimento negativo (-1.00)",
    "publicada há menos de 1 h"
   ]
  },
  "itens": [
   {
-   "titulo": "TozziniFreire promove quatro novos sócios em São Paulo e Porto Alegre - Migalhas",
-   "fonte": "Migalhas",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSlJfakRZMmUzRDExVHl1OW1XU1cwVjM4aWJ4SFdVRGxTdC1nSm1xZ192eG4yekpwVDBfX05IX3hyRmJmRjN4dmw5am1MZURiaDNCQ0pxbGNyRUZLNHlselpROGR1Y2ZVa0xReEc0bmNPR3pPNGdPNWQ3a0RjT2lRNFNOdnNPeWFEWFJnSlVrVFpIQ0dkZnQtUFNQX29rTFRxeWRIYUt1ZmVZSnprUGpkUU1R?oc=5",
-   "data": "2026-12-02T19:01+00:00",
+   "titulo": "Alerta de segurança quântica faz bitcoin despencar ao menor nível em mais de dois anos - Jornal Metropolitan",
+   "fonte": "Jornal Metropolitan",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2tCS3h2Y0JHdkJ6OE9BbjM0Mk5FYXc2QlNKbHRqNFR6YlFDSWN5SVRkNGM5WjdCYk9NZWtXQnFzb3AzWFhKWjlKcGZwT2xSR1FBQ1g1WnlIN0R0STZyLXVWWk9GR1MzcnBJSFlrV1M1akhQWDhuRWtVd0RpX1ZwcnMtTQ?oc=5",
+   "data": "2026-12-03T15:39+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 5.09,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Inmet alerta para tempestades em quatro estados com avanço de frente fria",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/brasil/inmet-alerta-para-tempestades-em-quatro-estados-com-avanco-de-frente-fria/",
+   "data": "2026-12-03T15:38+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.5,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "BMW Group investirá R$ 1,6 bi no Brasil até 2029",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/bmw-group-investira-r-16-bi-no-brasil-ate-2029/",
+   "data": "2026-12-03T15:38+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.5,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Plano bilionário da ByteDance no Ceará esbarra em restrições dos EUA; entenda",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/business/plano-bilionario-da-bytedance-no-ceara-esbarra-em-restricoes-dos-eua-entenda/",
+   "data": "2026-12-03T15:35+00:00",
    "sentimento": 0.0,
    "classes": [
     "acoes"
@@ -35,41 +82,59 @@
    ]
   },
   {
-   "titulo": "Informações Financeiras - Enfoque - Informações Financeiras",
-   "fonte": "Enfoque - Informações Financeiras",
-   "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxQb1R1Q1VSci1LN0JYRnpYYVdaVUw1Y291WEl0WUl2SDJXU1FVU3dIRzhHUlNwQTdSS3ZqVEg3cmc2bXVPRG9GSmJudlhtM0tlRFdpOTNIRy12NjJFb3JhZm5yUXRLazl4ZHIwbmNHVlFCM0ptTVp5U3ZxS2MxYXB5bURmZWg2amdNOVc2Ujh3cnpya0s3TldvMmdwWVNWRzdyV2xCSjlKU291MkFKUVFwRzJIQ3RaSjdxV0dBS3EtS01zMFZxUTNsamV1UGNPUThLT25abmxMQ05ubTloUzNTdVVlb1diU3hHa1o1Tkl3MHNURENUTjBHMGw1bUVIU3ZoS1pvaHBzSmJPWWR4Sl93YXh6ZlBjUGFEQzJENUJUSmZkMWV5MkItSlZhVVI4RGREcmJpWHhSeGVMSzB0YkZjZThZTlN5emk5aG5oQ3BmUFU3Sm5XSVpGT1IyS2lHZmFUZmp0VkFKdnU1WEdIdWdCMDFpVkJuczhUX2hjLWV1T05hMHJ6SmJqMVliX0x2UzE4WGVYTTNjYjNKYmdTWk5HV0NWcmlHcjJHWkpfaE52WFhqTWdOa295bFVjaU02M0lQVXIzSHdlVEpwRWRTUlJfLVRGZHFwZEs3Tzc2b2FlbThncmZsRENyMm02TzRCR3BNT1MtMkFFYWduWW9LZ2NrbQ?oc=5",
-   "data": "2026-12-02T19:01+00:00",
-   "sentimento": 0.0,
+   "titulo": "Wall Street recua enquanto investidores acompanham audiência de CEO da Nvidia no Senado - TradingView",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtelJaMkdScXJJanRBamYyeWpVNGdvTWNYa1A2WjcwWmF5OHBkQmVzay1Za0VJQ20ybHJXS3RSeXYyTHlkQ2VNSDBFWWI1ZjBtTnpvYjhXLTVhZXdQeDBpcmhCRmRlNWM2eUNraHo1ZGROdnk5Sksw?oc=5",
+   "data": "2026-12-03T15:25+00:00",
+   "sentimento": -1.0,
    "classes": [
-    "acoes"
-   ],
-   "impacto": 1.49,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Wall Street repensa sua estratégia cripto para 2027 - BeInCrypto",
-   "fonte": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jejlQTXp4dmZ6X2NnSXlmTnQ0N0tHX1liS2NFaTNlX09FVWc0V2xaeFdjMkpGT1JXZF9wbWFQZUVlYW5MckF4LW5JQVVzYXRNNjNUOTVGdTdlZ2dYOHA0LUpMdVlnOGFpNll5XzlIN3V4MEVoMTExLS1n?oc=5",
-   "data": "2026-12-02T19:00+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto",
     "exterior"
    ],
-   "impacto": 1.49,
+   "impacto": 8.88,
+   "cobertura": 3,
+   "motivos": [
+    "tema coberto por 3 veículos",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "IA ameaça criptografia? Especialistas recomendam ação, não pânico",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mundo/ia-ameaca-criptografia-especialistas-recomendam-acao-nao-panico/",
+   "data": "2026-12-03T15:24+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 1.48,
    "cobertura": 1,
    "motivos": [
     "publicada há menos de 1 h"
    ]
   },
   {
-   "titulo": "Como Warren Buffett transformou a economia? - CNN Brasil",
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQk5URkZiVmpZLVpDVDJPZlNjUHR5bXd5Q09nczkzZE9TclZkTXpvMEZKRENDQmpQTXF1b1BUN1BrQlFuSUU4V3BobGNkeEwyODBybTRiTGhyOV81YUpPTGd2ajJya0tSa21scjNvaXVySW9KYno1SWcwaWdjUXNUc1FCRHZfdXZiMElGWGcwT1BXcXljMjNoa2dvUkE?oc=5",
-   "data": "2026-12-02T18:58+00:00",
+   "titulo": "Indústria acumula quedas e vai a -0,2% em outubro, corta investimentos e ameaça PIB",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/economia/producao-industrial-outubro-queda-juros-investimentos/",
+   "data": "2026-12-03T15:24+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 5.62,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: pib",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Rio pode cobrar R$ 15 por dia de turistas; projeto prevê arrecadar R$ 1,2 bilhão",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/brasil/rio-pode-cobrar-r-15-por-dia-de-turistas-projeto-preve-arrecadar-r-12-bilhao/",
+   "data": "2026-12-03T15:23+00:00",
    "sentimento": 0.0,
    "classes": [
     "acoes"
@@ -81,72 +146,10 @@
    ]
   },
   {
-   "titulo": "Fundo imobiliário distribui quase R$ 79 por cota em dezembro - Suno - Investimentos Inteligentes",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaGFmYWxGZVl6YTQwZUlxSU10aXJLUjlIRjRiTml2Z21QMnFZT3luLVc2TXVEN3dsVXNCR3JNSWs4ZUEzS0tHM2t1N0FBc2F4a3NadkpaZEl2Qjg3VGQzWV9DeTZla1VyTTZ4WnU5bEg5NlVNbUI5a1lfUFpWRGVVVmZ6WdIBiAFBVV95cUxOVVpDM2EyeHVCZTQ0U2gwVWc1eXc0UlJXNTRiT2tIQTcwVEZoRm9GT2hjYVJ3QU9zOGw1aXE4bnBnUk84Zzk0SWdGcWZ6S3BWOU5tZFBMTkZ6OTlnTTY3QUV6WEtUUEpQVXN4UVRIcll0ZzFtUExFcVhxM0VMQUZpOXdyRkJyT0xB?oc=5",
-   "data": "2026-12-02T18:56+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.48,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Lula deve nomear Rui Costa para Minas e Energia, dizem fontes",
+   "titulo": "Ibovespa Hoje Ao Vivo: Bolsa cai com exterior e perde os 172 mil pontos",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/lula-deve-nomear-rui-costa-para-minas-e-energia-dizem-fontes/",
-   "data": "2026-12-02T18:55+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.48,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Alta do dólar traz ganhos, mas pressiona turismo nacional - Hotelier News",
-   "fonte": "Hotelier News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnp0bXV2d0dqaWZ1Q1hjUjVfajBkdEpNbjJmeS0zNTMwMHJBLTMxUmFpeVR4ODFDYi1YcC1uazdHcERlVlVWQlNKcVY4d0NFVmNGbVFEUV9RcWtqZDJIc2NmZ3RqOWdoR050RkJTMUhPRTZNLUdpdU5jN1J4anhpMFpCTURHaGFCcjZXZnJn?oc=5",
-   "data": "2026-12-02T18:55+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 5.03,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: dólar",
-    "sentimento positivo (+1.00)",
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "FII do BTG firma acordo de até R$ 118 milhões por shopping e prorroga emissão - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04YkcxanlReFU3cVhhME1WV3JxWVJTS3d2QU9aMXJCdExkMHA3OW5pbWhtd3pIanZSQWxJVzdlZjFhcmdqaUFYWDdFbU9kdTFlaGo2ZUQ3OHFmWkdZXzF3ZThmQzZoc1VfVWZmU0FXVnJNeVJRX3ZQNU10Z05ISHM?oc=5",
-   "data": "2026-12-02T18:52+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.47,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Dinheiro esquecido na Caixa? Veja como verificar se você tem algum valor no novo app",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/dinheiro-esquecido-caixa-verificar-novo-app/",
-   "data": "2026-12-02T18:51+00:00",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
+   "data": "2026-12-03T15:21+00:00",
    "sentimento": -1.0,
    "classes": [
     "acoes"
@@ -159,204 +162,180 @@
    ]
   },
   {
-   "titulo": "Moraes flexibiliza contratação de trabalhadores portuários para ajuste à escala 5×2",
+   "titulo": "A inteligência artificial está ficando poderosa demais para a criptografia atual?",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/moraes-flexibiliza-contratacao-de-trabalhadores-portuarios-para-ajuste-a-escala-5x2/",
-   "data": "2026-12-02T18:51+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.47,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "SBI VC Trade lançará empréstimos em ienes garantidos por criptomoedas em 2027 - CoinMarketCap",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWHYxeGs5MVdkMXRsRVJuUmVNVkNTemxTNEkxQTZpOWxRSkpqWDdZeExVcS1SX0lWcVhTNGRXbTlaV1FnYXZWQXJIWlZwa0Vwa2NNTkt5QmJOS2ZaNHQ0c1Jtb0RZQUNkVlNqVTdFejBLNTNYWFBwbkZMb2ZyUEJrUDhpZW9hNU1uaW10ZlRCaw?oc=5",
-   "data": "2026-12-02T18:50+00:00",
+   "link": "https://www.infomoney.com.br/business/global/a-inteligencia-artificial-esta-ficando-poderosa-demais-para-a-criptografia-atual/",
+   "data": "2026-12-03T15:20+00:00",
    "sentimento": 0.0,
    "classes": [
     "cripto"
    ],
-   "impacto": 1.47,
-   "cobertura": 1,
+   "impacto": 2.21,
+   "cobertura": 2,
    "motivos": [
+    "tema coberto por 2 veículos",
     "publicada há menos de 1 h"
    ]
   },
   {
-   "titulo": "Ouro fecha em alta limitada por dólar forte e perspectiva de aumento dos juros pelo Fed - UOL Economia",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0pCZ1VXdmNyTkYyS2J1bm5aQ0JBVkxWNEQtZFU3T0k0Z0hzWUVOay1Da0lsWlJBU3IzVWg5MmsxMER5X3dkRS10eDdxaVh0azB0X21lWVEwZkdRM2xVbWoxZy1PTTh4bnh5SGdUQ1F4U0xvMHI4c2lpNW55Y2RfcjAwOG0wcGRtbkJCUG1ENEdOdXo5RGxaWGtyWElLZDJteUQwVWF2VWc5aEYycnZVbFZsaHlnbFVOMmdyeWdYV0RmWExOMmJuSFBtSElnMGsyNUNocktiQk4xbHF6VmI0d09GOW9kVFJkZjFWQQ?oc=5",
-   "data": "2026-12-02T18:50+00:00",
-   "sentimento": 1.0,
+   "titulo": "A inteligência artificial está ficando poderosa demais para a criptografia atual? - InfoMoney",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzFxNzFlWE43SmhPNkhkbEFUbkxfTW41UzhOSHJ0eWpqX2twY083OE0xM0psR2pMaVdtSVpYWFU0ZWpMYXZyNXFJby1pclNiTmphZFNJVzdWai1IN0E1TWlMRVNBblJwUUN3MDJTZEdGUlByZGRtT3AzdEhuVWJmMzZIWGg0SXNqWkJUV2g0MlFmX1g0bnhZVWNlMVVrdHdLN1pUU190SXpFbDBNM0pEeXZqSG9EbUgwMjBZcWRDMzBtNkxK0gHKAUFVX3lxTE90VTZPWTZaWDAzMk5tc0Y1cXRmcjhLcTNDWFB0SEdKTml4TTl0ajR0Z2NKS0hOZjBEZmw1NGppRmlaeW1lcERYcV9vajlFSkhORmxlX211MmdQRDZxOWhQVTVLazlDVjNUOC1Rd0xaMmRwdk0xZ3hpNzZiYkt2SUp5T192OWxGVVZQbF95d3cwdU11Z1ZXRldSVDU2QlI1M25ULW0wd3pSYUIzXzNrWkl3WUFhWWRHMGdIek45cjZFcTVIb3FRTS03NGc?oc=5",
+   "data": "2026-12-03T15:20+00:00",
+   "sentimento": 0.0,
    "classes": [
-    "moedas",
+    "cripto"
+   ],
+   "impacto": 2.21,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Wall Street recua enquanto os investidores acompanham a audiência do presidente-executivo da Nvidia, Huang, no Senado - TradingView",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yMWxFclZYLU53allmWGJ3Q25mdmNCbmRqUFFUUWhFMTBOU2RzcDNTVkxOMm9TRWMwQWUwZVc5ejh6UUxJYWhwclZoQVFZSGJrb1BpQ1hlaGI2YS1HaHk0MWpNNVFVS0JsMXd1cjBFMmxxZ2xfczJZ?oc=5",
+   "data": "2026-12-03T15:15+00:00",
+   "sentimento": -1.0,
+   "classes": [
     "exterior"
    ],
-   "impacto": 7.95,
+   "impacto": 6.6,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Criptomoedas despencam após alerta sobre criptografia e bitcoin cai 12,6% - Valor Econômico",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcXU3c3JhQWFLWFBFMFM4VjM1VkJJNEJEOVFiR0E3X3drR0R1UzEwWVpveXVxdmh2V2N1QTNJTThkUi1XdXlQbkZjZGhjeHpXa2xqR0pOZWlYaHhBTUlGZXVkQVNuUEl4c1BJNlNuZm05MHFqVGhselJvbFBVV2o5ajNaY1MwOGZxVnVMck1vWnVrVHp5MGVJQnl0VklGX1dESjJUeDBHeXFyM1h1c2J4bllvekNIdXB4YWtqalB6NTA0OWlHSjdpd0F0UHlRU2RBNHd4ZDNULVIzdmxBWWh3aEl3MNIB8gFBVV95cUxPSW1QSFhsem92WDhZYUVvS0YxdUxEVVpTdmMtel9td0hmaHY0eTc5blA2SHVPZnh1aVFHR3lrYk9CQ1FmbWtvZVJQNFNWaXNEcWRPYVpLV2xRUWkxYTR1ZmUtaGQ4ZFpKczNNUW5ncTZOWnYtMklhbVZxZHVQbVhDRnlzS2wtRGpxN09LNHpRUVU5MTh6N1lVc2UwcGs2Uy1WTHR3M1BOZXhfVW1Ud3pSR09QbGM5TWN3alBCaV9kVlROUEwyZTdxeG9ZMFZLcjhKX0JtemtkWmlrZ2JTaWgyc2MtakthdXFUVG9TRDRJRWQzdw?oc=5",
+   "data": "2026-12-03T15:10+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 9.93,
+   "cobertura": 3,
+   "motivos": [
+    "tema coberto por 3 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Por que o Bitcoin está em queda? Entenda o alerta dos EUA sobre IA - Quero Bolsa",
+   "fonte": "Quero Bolsa",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aMGhUUEFuOWZ6VXZNU1ZmaXdTc251b2NNWEswSDc5OHBpbGpHblpGcC11LXFaZEY1R2pDOThWZXdQNE5nb0RPUXNYZF9nSFE4cFp3a2RYSWVDRzh0dWhENVpadXNFcWlPRzktcmpDWE9ValE?oc=5",
+   "data": "2026-12-03T15:07+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 7.42,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Totvs (TOTS3): Citi vê pouco espaço para novas altas e corta recomendação para neutra",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/mercados/totvs-tots3-citi-ve-pouco-espaco-para-novas-altas-e-corta-recomendacao-para-neutra/",
+   "data": "2026-12-03T15:05+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 4.36,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: juros, fed, dólar",
     "sentimento positivo (+1.00)",
     "publicada há menos de 1 h"
    ]
   },
   {
-   "titulo": "Previdência terá ajustes, mas sem mudança na idade mínima, diz Wolney",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/previdencia-tera-ajustes-mas-sem-mudanca-na-idade-minima-diz-wolney/",
-   "data": "2026-12-02T18:48+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.47,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Relator propõe reduzir maioridade penal para 16 anos em todos os crimes na Câmara",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/relator-propoe-reduzir-maioridade-penal-para-16-anos-em-todos-os-crimes-na-camara/",
-   "data": "2026-12-02T18:47+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.47,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "RCRB11 eleva aluguéis em até 17% e zera vacância física - Suno - Investimentos Inteligentes",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rdG9vSWFXRHFVTUJ6OV95UTNpUGRvM3M0bHFZVnNNRWVlVWlJU1B0alk4MmlMNEhJbkVva0RrTXBrZ1NadWpuU0JfaWV4U3BuV0tlY040Z19EU0J0cFdBVFUwdkJUcGluQmRZZnFFbzRoci1jN0JVedIBfkFVX3lxTE9JZGlFSjBnZUZXRm5ReUJnbG1oVlhjbmY5WURBcWthVzBZOEM3Z2lOWk92c0FFa191dnNCRlFMbDVMSzBCWU91Wi1sTGM2UnAtNDZkMUFYQ1VxeDZId2JEWUpFOTN6VVRKdndrVU9RZXNoY2htVmlIWE5WdS1PQQ?oc=5",
-   "data": "2026-12-02T18:47+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.47,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Durigan publica foto com Trabuco e diz que transição na Fazenda já começou",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/durigan-publica-foto-com-trabuco-e-diz-que-transicao-na-fazenda-ja-comecou/",
-   "data": "2026-12-02T18:45+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.47,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Justiça penhora R$ 1,5 milhão da OAS para pagar Lula após venda de triplex no Guarujá",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/brasil/justica-penhora-r-15-milhao-da-oas-para-pagar-lula-apos-venda-de-triplex-no-guaruja/",
-   "data": "2026-12-02T18:43+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.46,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Fundo imobiliário divulga dividendos de 1,21% ao mês; veja - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QalVZR3Z6X1JZbWp4cTI5S01QcjROR25jV3k2NzItR1RZRXhrdVhEM1RmN1pHb1RzaXlPNV9XTlNvZUdRSXEyNnBpNXVyeWhhZmFJU2FXbE9WV2xrdEJDd3l1MnpmdXkwUHZPSnZUdlNtMnBveUE?oc=5",
-   "data": "2026-12-02T18:41+00:00",
+   "titulo": "Fundo imobiliário pode ter imóvel desapropriado no RJ; entenda os próximos passos e o direito à indenização - Seu Dinheiro",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGthTUZIazh4LVBaVjdtaUdINjRLVGRDY016ODdDUUx1VEhvaDNERjRhTFA2SXlUTTI4aF9vOWtNY3I5SjJ5Mnc4YXFqb0hKdnNZbnJTeF94NmxXdjZ0WFBGOGVzUXltZ2hXdmo1Rkw4Z1NxeWFFd05YX1p5WEgxTWZ6THB2Mk1iUXlfVnhvSTJvY2h5OHVsVWZMS0JQaUFaczVhM2tsMFg5YnJTN0FpTEVYbkRQUnYwcG5jRTBiZlR4N19OZjhyaEE3SS1HMWFFVTI0alRRMXZMQ1ZROFpwQUFpYw?oc=5",
+   "data": "2026-12-03T15:05+00:00",
    "sentimento": 0.0,
    "classes": [
     "imobiliario"
    ],
-   "impacto": 3.07,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "palavras de alto impacto: dividendos",
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Dólar em queda muda cenário de preços e custos para produtores de soja e milho; confira a análise de consultoria - Canal Rural",
-   "fonte": "Canal Rural",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNR3h3VTRKS0VVekZnNWt5cDgyNXhCdE91T1ptejFEbEFNWkMtajNHMzVMZVduTnptUkxkbTZodnNQdEE2RWVfODM5SHlaV0dGYmpSOERkQ1hiSERBLUVqUGliWml1aktsYm5mOFhsZjlaTENpQm1JQWdiM1RxMjM4VVZSbWJvZlJsYUEwZm1ZeDVTZnBKcDZzWjZoUHNQUmtkYnFRMGZnaEE4TWlvekQ4TjR5UnQxTEVJaEZoMVdKaklRN1BTZXpQN0lCaDBCZ0J5bUpSOGUzS19LV0xxUXVHZkQ4Rm9hQVZ5c285WHVhZEIwNTdGY1VaXzBqLWRENl9vcGdmbA?oc=5",
-   "data": "2026-12-02T18:37+00:00",
-   "sentimento": -1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 4.95,
+   "impacto": 1.45,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: dólar",
-    "sentimento negativo (-1.00)",
     "publicada há menos de 1 h"
    ]
   },
   {
-   "titulo": "Dólar opera volátil com leilões do BC, enquanto Ibovespa recua após PIB - UOL Economia",
-   "fonte": "UOL Economia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzVCa055UVN3WVg4RWR0V3JhdFJkdTJQZzhTVmNWNjFocFJhOUkyR0NDa3h6NDdVWml1Y0VxOEh4UzBLOFZYRlRGX2lUQUZHdnJVZGFNSVdNUGFNUlhiLWRad0Vmd2Z6ekpiaFNvMGV5X1RLV0dwTUlWR0dGQnZYMWNucHRoYUoyTzByMjdmLWxObFk1MVhab1lhal9TVHI4eGtXUUYxY3lQd2ZUMWNZWQ?oc=5",
-   "data": "2026-12-02T18:36+00:00",
-   "sentimento": -1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 6.11,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: pib, dólar",
-    "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Lula indica veterano do mercado financeiro para comandar o Banco do Brasil - bra1.com.br",
-   "fonte": "bra1.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXBBbjJfcDVnT2h4dW4xbXJNUU94bW5MWmZxOGRDa2pPNkMtUFVMd0lvZ1NIVGg4N3VDTUFzUE1rTENxanBGc2JmSWFTcXc3WU5pbVVaS2VaOEQ4bDR2RmFRVWZPUFFhVnJWblgwLW9rQnFTdGpnSlc1ZDkyanF2WUFKVG9YWnZhQkVLNFloalQ5Z3VTT3FOZndvdzFXVm1HNUk2MWNESnRqVXJ2VmJURnliVUFTMl8z?oc=5",
-   "data": "2026-12-02T18:32+00:00",
+   "titulo": "Wall Street abre no vermelho - Jornal Económico",
+   "fonte": "Jornal Económico",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xSENQUGxVU2NDeXZpOHZ2OUlPT0x1bUxsOUVndFBxM2YwNXJqQVpDWmFYOG5FODhNVFF2dWJLd0sxMmNWNjVHVjBFRmN4NkZqX3ZwYUJRZ2xacEZ2M1lpbWxjSlJSYTZDSktPNXpac3NJNFJzcEF6YkYyZ0t0UQ?oc=5",
+   "data": "2026-12-03T15:05+00:00",
    "sentimento": 0.0,
    "classes": [
-    "acoes"
+    "exterior"
    ],
    "impacto": 1.45,
    "cobertura": 1,
    "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin em queda: o que esperar após o alerta quântico? - BPMoney",
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzBuakpTLUNxLVNhY1BWUnJIaXRpa2hEMW1WeGMyWF96UEdfRGlZZ2RzS1FrRTBtU2hUN2ZlUy11c29yWEMyakxSbHJyX2FzeWdaR1NMcmludVRqSTBmV1hoY0VQQnVSMHhscUhma1RxdkNnZ3NQZFZnVDYzdkF0WEhpN20wWVM3S012NFJR?oc=5",
+   "data": "2026-12-03T15:04+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 9.87,
+   "cobertura": 3,
+   "motivos": [
+    "tema coberto por 3 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Elon Musk diz que Bitcoin está seguro “por enquanto” em meio a temores sobre ameaça quântica - Portal do Bitcoin",
+   "fonte": "Portal do Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeEY5NjlfNGNNT0dSYWt5ZXZjb0V5ek5iLVA3WUhfN2xtU08wTng5em5tZzFxU3ZCNGhWdTZZUGt1ZktqT0ZPR29iMDJVRDNUdEh2T2x4WUdDLXdhalJjR0FWR1ZxMHY3ZW5sSTJvTno1Y24tOFh1YXFua2dpRlh6eDRwNHV0QjY2RGhXdFNPN1E1alhjLUxET1NHbTVHNkhkcUNHR3J4dE9SeEJPRzl5clFzUHZvN1VQQldDTW4xaU1nQlRn0gHKAUFVX3lxTE0tWGo3TFJnQlg4TzF6QXJURTF6RFF5U1FrWWVHdGpDcnpObHczYS1hcUF1eXd0RDN2NEJFQ1U2amdkN0lCZFpSYjYtNzlfOHpDYktacll1eWtTd3NEM291dVczTkFfb1Z4VUVlaVBET2x1d0cweUlNeFhwcDUwdnAtdnlwY3B3Y1gxLWZ2UGg0T3I0cXduZ0NmN2wxNGJkcmt5RkZRWEJxUWEtYnVMQ2MyZ0IyblAxZWt2QU1vbUx4Q2dFaHJSVGROa1E?oc=5",
+   "data": "2026-12-03T15:03+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 2.03,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
     "publicada há menos de 1 h"
    ]
   },
   {
    "titulo": "Dólar hoje: siga ao vivo o valor da cotação - GZH",
    "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZy1heXNFNkJNc0txR2wyenJSaWdxSWdoT3ZRZFE2blQ3NEhHRFVHdkdERFpQTW5jUzJPM2tyRG4xOUFtOGUycWY2dC1JdWs3eWhjeTB4UThGMUxoWmEyc0EtLVFudTMtSEJod0h5V2VROElPNFZndU1UWkI0djl2OFRHMTlmNnpxSHRkaG9TTTI2Tmc3cHdwTExPWjVHLThZMDVjZ2ZwMm9fRmYxeVJwT05ZcXFrUkEwV3ByU1pFa29mSEdoNXc?oc=5",
-   "data": "2026-12-02T18:32+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUVnWmVGT0FiNjZmbWRrdExFMUtrYjdvcklkeFRwV3A0Skx1eHQtNzdjT2Z3TDZmUzZuMHlNRDFyOGJaNHh1cmhZZzFvdU5qbl9IMmI4T3loNlVCb0dTUWVVRmR3VUVtN29hbG45OE5LUjdQaVBnelZObGJfZUM1Q0lsdDFRNG9DRW15VFpDMmtRQWdtZUhiRmxHalo2eFNYTWxFbkhXQUFFREg3OTRnY1UweXpUOHpwMmNyMGpWSlFEaHN2RFE?oc=5",
+   "data": "2026-12-03T14:59+00:00",
    "sentimento": 0.0,
    "classes": [
     "moedas"
    ],
-   "impacto": 2.03,
+   "impacto": 2.02,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
@@ -364,25 +343,10 @@
    ]
   },
   {
-   "titulo": "Vestuário: Lojas Renner e C&A focam em produtividade em meio a pressão no consumo",
+   "titulo": "Tribunal nos EUA autoriza execução por fuzilamento de autor de massacre",
    "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/vestuario-lojas-renner-e-ca-focam-em-produtividade-em-meio-a-pressao-no-consumo/",
-   "data": "2026-12-02T18:30+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.45,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Trabuco terá voz no ajuste fiscal antes de assumir Fazenda; entenda a transição",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/trabuco-tera-voz-no-ajuste-fiscal-antes-de-assumir-fazenda-entenda-a-transicao/",
-   "data": "2026-12-02T18:27+00:00",
+   "link": "https://www.infomoney.com.br/mundo/tribunal-nos-eua-autoriza-execucao-por-fuzilamento-de-autor-de-massacre/",
+   "data": "2026-12-03T14:58+00:00",
    "sentimento": 0.0,
    "classes": [
     "acoes"
@@ -394,137 +358,205 @@
    ]
   },
   {
-   "titulo": "Grande parte de Wall Street sobe, mas a queda da Nvidia ajuda a manter o mercado de ações dos EUA instável. - Tribuna do Sertão",
-   "fonte": "Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZThUamIxRmF5c3VFM0JwRnZHT1IxMGxkZDZ5cFB4Q2pkVEdfalRXbEFhOV9TZ3c5dzAzSzJzMVo3N0kxang3N3BhRG1KaTc0YnpaWDAzXzlCTmloSmFiQzVoVXhLaFB1clczM3h0bFAxci02c3JReHFtM3hGUGZ0WXQ3blBOVkdzNzdhaDVHN283YmNiZ0ZWaGl2Y0FCZVlNXy1MbFVDTkNUYWFJVHd0WmdQWEVlSnppWWZqQkZNSW9QX181SXpxZEhBa1JmVFl2eGpyRG8tX2tQMmMwM3dOVy10eFkwWkU5dVhNYWlnb2t4QUdNSUdIWHN5NjF5eXJJYlBR?oc=5",
-   "data": "2026-12-02T18:27+00:00",
+   "titulo": "Bitcoin despenca mais de 14% após alerta dos EUA sobre riscos da IA à criptografia - 40graus.com.br",
+   "fonte": "40graus.com.br",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5cDR3OXVNM1RKTk8xSkd2S0pNVjVNTGk3VHBtSk5xR3VxNlFpenNLbFFhLXkzYld5VFFPR2ZZbXFaZWozY2p5V3IwWUQ4TC1CQjNOZ1pDQ2w3UDQzLUhnMjZBVzVHcUtmRmt3TlRRWVo4UzduNnV0SUdRa1JPcUE?oc=5",
+   "data": "2026-12-03T14:56+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 12.26,
+   "cobertura": 4,
+   "motivos": [
+    "tema coberto por 4 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Wall Street cai com Nvidia e preocupações com segurança cibernética - Money Times",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mU3BySWRYRXRSWnBnWTk3QTdILWNGejFjVDZmYmdPU3daaHl1bmZRTm1CY3RqQkRicFlZZ09EMDdDX1E0aWZfRmNIYk11QnRjTlRRZldkc2NRVEZuS2dwb3NnQ2lTeDZTcE8w?oc=5",
+   "data": "2026-12-03T14:55+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "exterior"
+   ],
+   "impacto": 4.32,
+   "cobertura": 1,
+   "motivos": [
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "FII acerta multa de R$ 6,3 milhões com saída de inquilino; vacância vai a 21% - Fiis",
+   "fonte": "Fiis",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2NEanNNUG8yV1RFOEk4aXY1blhpdnNHNUhtYzBJZFd5N25CRjR0U0NmU1JaWGtaeGZFWnhKOUNpekRRX1EyV2FwOUNQRmxBdkt1WjVXZU1JTEZMSFNtcE05Uy1oN042ZWxFUGpzT0FmWlc3elJDZ1pLZ0hOX2IyczV5RQ?oc=5",
+   "data": "2026-12-03T14:52+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "imobiliario"
+   ],
+   "impacto": 1.44,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Pressão do rentismo contra investimentos da Petrobrás é sabotagem ao país - Hora do Povo",
+   "fonte": "Hora do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVFrOGVBcXhWNlBPUHFMQ0J5SUJDbjlKa0twY0xhanVwQWE1aEdaUUlwN3BfZmpvU3BLcGR5NVZuaUJfV25FQVlwblh2ckU2anlaR0NPRV9XVlUxNzBfRElZNXgzSjRaLVR4d1BUU3VlamNSTVpmVTR2Z0dhbkNhWVJZd0NMUTZ2Ymk3NGM5UEYzXy0wZEdnT3Npc0owU1FaUFE?oc=5",
+   "data": "2026-12-03T14:51+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.44,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "IA pode ameaçar segurança do Bitcoin? Entenda o alerta da NSA - Fast Company Brasil",
+   "fonte": "Fast Company Brasil",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNVVLeXZUN1lYZXBLNGRnSEJGclFxYVQ2U3Y0bTRWTGJhVGhlQXUtT3VoNFBEdEZfYUtiWXVaN285MzF2ODFYUWQtbFFVZmEyRERuRU55dzNEZ3RqT0lOWlNvX3ZuRmNNSnJYbEJqdklCWGg5RTAtdk1iOXRmVFlKRFd0S2J1UzFTakhCQUFBWDM5TEFiekx0RjhhYnBYdw?oc=5",
+   "data": "2026-12-03T14:51+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 2.01,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Caminhões de lixo com câmbio automático quase dobram o rendimento do diesel em Sorocaba (SP) - Blog do Caminhoneiro",
+   "fonte": "Blog do Caminhoneiro",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMVBldDRUVmZoOGNhSmM0YUJjOXNZMC1qT2VvazJ0ZDRtcW81d3pYTWVTR1FoQ2otVEN6MHpRcVdtSFhDajVuYnZKeWhGVHBKVnN4REtTODJqZnIxeGJxbmNFc1pUOWhTTnRXb3p5RWlGdmdTbmU4UXA1YWtQTnBnbDJ3MVh6YXo2bTFES3h5N2ZaNzV1S201LVNEcURPa3h1aGRmMnlmV240aFM2dDV3RHMxZnd5MHFGcG1kVTlQdlBPWGFYLVdSTVRB?oc=5",
+   "data": "2026-12-03T14:47+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 1.43,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Executivos do mercado cripto tentam acalmar investidores após quedas - CNN Brasil",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONnVWVW03elNxWXYxVGtieENPRTJ0ME1fTkdXS1JQQUxUczdWT2UxZi1DTEdjdDlDSDYxMXJEbUtBT0staTV5UmFTYmk0b05JaEg0U3lkZ2lBd05oZzN0WnhzWi1iQW1sdHktZ3Y4UXU1aFZYTG9acHVMNUhvLWJNa0k3UmVxOVg0eTdOYklLOUZxb3ltVUREeFBGak1sVXdiMEtBYXg4V1ZUeHBKRklzUkhXWFhTWmh2NGhTWF9pb3R1dw?oc=5",
+   "data": "2026-12-03T14:40+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 4.27,
+   "cobertura": 1,
+   "motivos": [
+    "sentimento negativo (-1.00)",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Wall Street abre em baixa com expectativa por audiência do CEO da Nvidia no Senado - UOL Economia",
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSUVwMUVQcVE5X2lyMHdpblBEWmNmcFNQaFFVSm9sbEo3ZHBDM0d0YmRpNW5FaFBnVl9KbXV0QkdHUV91Nms2aU1oX2hJV1E4a3VwbVhmU284UlFWQkFNc213RzM4QWJkUk1NbjdyRmU5S3JkV0ZwbkpMcTkxLUVCOWFGTU9CbjJlVEUtVkZPTTQwRTNiQzFsV3BzSWE3WXRhU2xWbGs3Z1NSM2hLV3lvcGUwYjliNml3RFExM3NxNkZobjF4ZG5UWFlZdkU0X2EwdVV6WlFXSUxTQQ?oc=5",
+   "data": "2026-12-03T14:40+00:00",
    "sentimento": 0.0,
    "classes": [
     "exterior"
    ],
-   "impacto": 1.44,
-   "cobertura": 1,
+   "impacto": 2.85,
+   "cobertura": 3,
    "motivos": [
-    "publicada há menos de 1 h"
+    "tema coberto por 3 veículos",
+    "publicada há 1 h"
    ]
   },
   {
-   "titulo": "Agentes cumprem 65 mandados de busca e apreensão em quatro estados e no DF para desarticular esquema com características de pirâmide financeira - PDNews",
-   "fonte": "PDNews",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSVdRR0F1WHU5QmQzUkxVWjd2QmZwWVpwY3pYTmNuRWFWU0J2andZNlVhR3A3TGg4QkhjQnFWUUhyYVBBWkNMWDJHSHRkOUp0UVROaHdmRVJsUVhKclFiakRGclFybi1xNWVNSkhES0lVUlFDa3U4cFlCOXZ6REJ6d0FDWW5VaDR0TmJaT2ZzYVdXeWxUaXZjYnZjb0tUWFBNZVBwQmZwb0ZlNXpNVlUydTJ2bnlpR09JakF5eDR6aElOdGkwbkhiZlpUaXF2UdIB0wFBVV95cUxPN0p6aU5EeFowa2IwdnJoLXZ4VmZIeHdCZkluaFROT1pXZzhONm5VZkJPOUxBNEFKUlhYaENEdkRrUDVDbFRYR1NpdlQxUkFZYms0MGl6dU5wX3lDZG9yTXI5MEZheHdmZlB3OHhuNUJnOF9KTFg3ZHdSNTZJbmd0Qk9PcGdyM1VDTWxXZzgwYk5tRGlqLWVQcW5hQXZMTVY5SkNfUlFOU01OYVM1Vzl2eDlYYjJqLTBoZ0RzQ2d2QWM1YjdBMXZmWHFQR3Y3MkFnMS1V?oc=5",
-   "data": "2026-12-02T18:20+00:00",
+   "titulo": "Wall Street abre em baixa com expectativa por audiência do CEO da Nvidia no Senado Por Reuters - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcllYcUNPZXdMbUtyVFVxTm5ZVmlQNzNUbURKbEpnOW9PUndqOUIwcDNyV1JaMnpkNHN0RGNXWFp0U0M1a0hIV1M0SE83WjhJUjU1OFh6Vnczb1FvLXBMNThjQ3dodmNQYmgxSnZtS3hULUlkbUFYSUx0cTdJajVQTXU2YmxibXlDWWxKN1BrMG1TME1FRmtDWnZkZ2E0MXB6OUI2ZmkyMllYRWpjT3pRV1o4TlBnNGZnbURXaFc0a1ZsSXlpZmI2MmJTM0xGUTloR19nUQ?oc=5",
+   "data": "2026-12-03T14:40+00:00",
    "sentimento": 0.0,
    "classes": [
-    "acoes"
+    "moedas",
+    "exterior"
    ],
-   "impacto": 1.43,
-   "cobertura": 1,
+   "impacto": 2.13,
+   "cobertura": 2,
    "motivos": [
-    "publicada há menos de 1 h"
+    "tema coberto por 2 veículos",
+    "publicada há 1 h"
    ]
   },
   {
-   "titulo": "VISC11 vende participação de ativo por R$ 72,7 milhões; entenda - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OaE5OSHlfVFVIZjhzbkdvUkpvS1RnaThPeF9URlM4SlBwZGF1bE1xaUsyMXEtdGdoLXg0NUt6V3FKUmhrRGlfVXNwcU56N0g3YUNlRjZUV0RBemlJSGJwc0twOG1LY1NMOGlaUUdVZmo2MXhTWEE?oc=5",
-   "data": "2026-12-02T18:20+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.43,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Mercado de US$ 32 bilhões leva colecionadores de Rolex ao Reddit",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/business/rolex-omega-e-negocios-de-us-32-bilhoes-a-febre-dos-relogios-no-reddit/",
-   "data": "2026-12-02T18:18+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.43,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "BTG anuncia compra de participação no Cataratas JL Shopping - Suno - Investimentos Inteligentes",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVp6YS16MnYwREpHRzRicG1EdkYwdlc4ZTdxNDVNT1NZWHM4XzVmMkZ0Nmt4SWZlZFU0QmFsV2p6TDVxbVp5ai1XUElMeVZETmRNay1zS3RQRUd5N2hEZkhJMFN6YVRyOHdCMHFmRUc4MUNVNTdBT2dtY1pYQjRfODh5amHSAYoBQVVfeXFMT0w0LTBpR19RNnhERnVqbGItLXMwWk9FaUx5QzBLc1RkT3NycnREbXg5TVVDcnVBQy1oemJOdFNoTDNBand1OFMzVUpvR3psdHUwQkJPcmhVQXdpY21mRzlaN2NxS19nNU1YLXplaFZiandkM1pDUHFScmY3akRmeWs5VGZSZFRlZFNB?oc=5",
-   "data": "2026-12-02T18:16+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.43,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Recuo do PIB foi maior que o previsto pelo mercado e pelo governo, e ministro culpa juros - Santa Portal",
-   "fonte": "Santa Portal",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeTF3aG9ScmVDQjlwaEwzdEJFZjUxamN4akpuZmpsOF9WbWx6cElZTkhtRWRYTGtHN0NoWldNRkNYR2trOW1sVWUwQjE5MXlBVW1CdHhtU0R5aE1GcDYxUXdwNkllWkRMUy1qdTdnNjlJUHBwMHVpR0FSSnNxdTJERWFuUFNOQmhRMmdTS2wxMWNZMDI4d2Z4SzdnTUIwYXd0eENJcHphb0p2a0ZBMXR3UlE3dE5IamdGVm10NDZ2SQ?oc=5",
-   "data": "2026-12-02T18:15+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 3.71,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: juros, pib",
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Iene japonês: recuperação frente ao dólar americano é esperada em 2027 - Rabobank - www.tmgm.com",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVVVBXzIyQUhrUFAySFV6NmlVakR4dXI5Yl9SR2ZNTXA3c3V5cjdIbkJsZGtoeVNscExFSWxjMXlWQk1DdzdkblZicG03ZmxzbWJpYmR4RDJQVkJLdGZiZG5lSTJoSkhVVmt3N1VFSTA3bmRyc3kxSjhPRVRFaXd3N2pvMFBXTVlweVE0NGc2dnM1NjBjbFktMjFBekFzSUtFVGhYdGNVdHc3NENZRW8yMjdoYnRFQWM0WF9zbkVkWTVBd2N0bWwydWxPRQ?oc=5",
-   "data": "2026-12-02T18:12+00:00",
+   "titulo": "Câmbio Verde de São Bento do Sul terá mais três edições em 2026; confira as datas - A Gazeta SBS",
+   "fonte": "A Gazeta SBS",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFpvSlRTQ3ljMk9XNjZueHJ1bENVQTJ1YTB1VHNpeGxlb1B4cy1UN25UaHhTakhTOGx1SlVpWFg0UEw3OWI3ZjdqVWUxb0hrbkJFcW8zaTZ2aTBRMEpjeFI4czdOQ0h6MHQ1NzFOTkVTXzdQR3JoWFBaOWR3NU01Rm9fRWJIU282eWQ3NWlNV3pUUUM3aTFXU01uY0txWXExUUczVWJkZC1Edw?oc=5",
+   "data": "2026-12-03T14:39+00:00",
    "sentimento": 0.0,
    "classes": [
     "moedas"
    ],
-   "impacto": 1.99,
+   "impacto": 1.42,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: dólar",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
-   "titulo": "PVBI11 divulga valor dos próximos dividendos; veja quanto será pago - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9idVFLRDkycUZkZ3lrMzBoZDJjRWZaX0pZY3RMTmlnS3REdmktX1JYTWJUVWxsNFJQQUYtZ1gtazNIZUVzN2w3NEZyaFVnNWlDSDlnd1U4VEd6R1h2MjVYUGpjOFRfaEYtTFduZHJyZm9OaHZsSVE?oc=5",
-   "data": "2026-12-02T18:12+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 2.99,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "palavras de alto impacto: dividendos",
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "GRUL11 compra galpão logístico ocupado pela Shopee em Guarulhos - Suno - Investimentos Inteligentes",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXZxOWtzWmJHMUZvMGNCTnpYcU9rNVBNMHBRRkxZRkdSODdwNDV4NDIxTlZlV0dwVHFabVVwT25fNVdrTXFxZ3I0b1pRTGpFaGc2OVJGNHVnOW5POFlmM0VObFNZUk53b1JRMk1tb0xZVmhJSVFKbzVQWjRNRnBXNFJpcGtEQ29w0gGOAUFVX3lxTE1EbFFfT1Q5WU0tRHNNRk5CRFZGSmxrQlhXdVRfWlN0OENOWGRJQkxRbXVkQkx3alFJMHBBRWFLOURWTExIT1piWHhnY1R0b25KbTJ4eGdOcVdSMHA0NWhuSDZMNm9PUFBEUzhEX3BzcmZpMEFqUExabnl4X0tWaDBCeXpOT0hLMG9vSGdNaXc?oc=5",
-   "data": "2026-12-02T18:02+00:00",
+   "titulo": "Mercado financeiro abriu o dia em tom de cautela - Monitor Mercantil",
+   "fonte": "Monitor Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXo4by0yS3Z5dkVJdF9fZDlNWTE1Q3Y5U1Q0RVVmRG1KR2dDTk5qZG50djNSc0tDNXNTLXVmZjQxa2pfZGVjckpBY3BteXlpMG1PZTFoeXI0Q0x5STE5V21zdFAxeTRObjlvMUtTd21Lal94a01IcWpoZmxqaWZNZXI0MjZVbWZ2?oc=5",
+   "data": "2026-12-03T14:35+00:00",
    "sentimento": 0.0,
    "classes": [
     "acoes"
+   ],
+   "impacto": 1.42,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Dólar avança com apostas em alta de juros pelo Fed - TradingView",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcFFpVXh2Sm50YVpscjUyb0wtVEZNNWpFeEd6dFY5aUJpMEJyZFM2ZThBaDdyNjI0QVhYdXZpTzE1SkFybndRVVBwZzVmMWtXY0F4N1lFZnYyWGZBaHlvM2pJS3dGSl9rSmVuWWEzcTRjaUl3T3J3?oc=5",
+   "data": "2026-12-03T14:32+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas",
+    "exterior"
+   ],
+   "impacto": 7.63,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: juros, fed, dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Empresa de criptomoedas ligada a Trump, que enfrenta dificuldades, apresenta planos de consolidação de ações diante da ameaça de exclusão da cotação - TradingView",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nSUxIODR6MDMxN3FKQTV4SGZYNk1iQm1mX1Z4bWFvRDJNcjZhR2k3a0ZrZnlLcklDQUFDN0sxajVTY3k3MUxHdHV4UU9IQnNnQXlxZ24ybWdDSHdxT2VtckdnRW50UlhSc0Z4Z3VybGpBSEVvVUp3?oc=5",
+   "data": "2026-12-03T14:30+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
    ],
    "impacto": 1.41,
    "cobertura": 1,
@@ -533,201 +565,313 @@
    ]
   },
   {
-   "titulo": "Luxor minera teste de defesa quantica no bitcoin - BitNotícias",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeTVGNWt1Qy1lWmxVcEVSclo3dS16dU5UZXNvS2ZmVjRoRmNsZ0ZHOVFGQk9FRWQycW9GNUtocWo3TWcwXzBmSUd5OTFyZGxON3ZfeW1nX181R3N1MmFHZURiVExMRkh3ODIyMzRfS1F6Yk1yN1dvUXgteEFsNnIzQnZTZElDb3lY?oc=5",
-   "data": "2026-12-02T18:00+00:00",
+   "titulo": "Café arábica sobe em Nova York, e robusta recua abaixo de US$ 3 mil em Londres - Portal do Agronegócio",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdVBIMFVXaW9SVHpNNFhaTm1SU1dVWkg2dnY3MHF5WVBmMTdZWEN2T3dvcjh3YW1wOWFOckZWT1drNUVWQ3R5TGgwOUc0TDZHMDlSQkJwaGJsUEtxdGdFMnFIT2JBc0haZkFtWGpITmV3QVlnS0xhQnozSG1qMnZPUndIV05fRFhPUXViZHBybFR4eWdPcTBQdC03c29UX1R0V21QTGVrdDVxVk5BVkFJWmxMNEdYbUZyRU95OTg3TUVESW9KRGlwUXNnXzdjV2JLXzdRQ3FUYWU?oc=5",
+   "data": "2026-12-03T14:30+00:00",
    "sentimento": 0.0,
    "classes": [
-    "cripto"
+    "exterior"
    ],
-   "impacto": 1.97,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: bitcoin",
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "FII anuncia negócio milionário com galpão da Shopee no Aeroporto de Guarulhos - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYcjlCdG5lUkZnRndvUEJaeUo1ci04YlFHbFJmTWs0WFN5SmM0Rzl4cnBoSEJrTC0xQy1zT2tuYWRFbWlkajNLWU9oVEYyTkRDNlRzVEE4T2E4VlR3bk5pbm55RTRCMXBPM1Rzc2ZwUDcxUkdmTUsxS3lR?oc=5",
-   "data": "2026-12-02T17:56+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.41,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "Binance notifica 23.444 endereços de bitcoin após ataque - BitNotícias",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNanh4b1RJYURQZ0gwVFVqby1hTzlDZFM3VUxKNXlWREpqRXlEbklhNm5wNWpUWmt5eWh4bldWYTVDSXcwQ2N5TWRPNGVMcXhoZWtNQ2JyeHo1cmFZdXFTQnV4WDFIMFo1ZzcxQUIxZTFvMXFabkFxRERwd0xOSm5oMlJTZTVuUjgyRWJ1d29n?oc=5",
-   "data": "2026-12-02T17:47+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 1.95,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: bitcoin",
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "Hackers roubam 50 mil credenciais, incluindo chaves de criptomoedas, e Brasil concentra 22,9% dos casos - Livecoins",
-   "fonte": "Livecoins",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQ3hoUnVOdlU2dTA1RW42dEhXQ1lqMUdwQlFMS3V6R0NJM0JGYUlPLW4zSG5GZVVKRmNoa1BiYTdWX01rQlF6Wms1bDlTeU1CUjRsTU0yNHlTd2xaT0tLdkM2eUpTbG1tR0NIanpIUDFUSXVYcVNOQ3QyUGNNVVB0M2UtZE8wMFcxdXlPMV9kNWVxbDl0SEtkSE8xdjZwb0NxcndsWlhDRXZlclVORHpJeklsWnF0eGttdUk1UnBPTjJCNkRnOGphaC1iRVZDN2t0aU8zeVhyNURJbG0zYmFrcHoxWFBma2U1X3B0cG42OTZYdmEtM0phcnVLTVAwR1AtNEZYSGpmYlnSAcgBQVVfeXFMTnhyRzRSYXVKOFhqQmxIUmE3cU5STTA0OHBXQllFMWNhNU5aY2hjcmZHRHpwYkMxdDN6OU1Sc2xaX0c4bXM3VWYwUXRyVkFrYzY3M3U2czhiMW41UURKaFJES0d2dDdjb2dKWTRuMFhPSzd6MVpWTVlMVG55X2ItdjM2MnJ0SmJrM2RIVlZGTktvVGFVN0d2SVBPTV9WRy1ZZndobjBVai1GNUVNSXljT0Y5UlFWUXFwakRnUjhYOThtdXJuOWNybGw?oc=5",
-   "data": "2026-12-02T17:43+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 1.39,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "FIIs RPRI11 e VCJR11 serão liquidados após incorporação pelo PCIP11; veja detalhes - InfoMoney",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM3ZwT2kxNy1zc2U5MllVQ0s0Yy1veWg2RXBhYlZ2X2NLYVE0NlZpaUZJNFZ2dWMtdVlpR3FFMFlrN0Itam9nR1k5RUlKVUYtU3ptOVRCSXZRaEFxZjlEYVBzTGdQQWF5eVIySEJOUGxrdlB0dDd4WkZ5YjROckFYMUd1Z003SWlMUE53R0c2SFE4dnJoMWhONXRqT3JPWnA2SlRUTXhVem84Y3ZabzVEUkdsSXFfdDBBaUVQMEw5YzBoODDSAcgBQVVfeXFMUG0tdzRjSWVKVEpScWdYZm0wZHVLdDVlNTFZaXlRYVZKcExVQmpUdWp4RGF0NUl0cE5TMm5DU0dsaEh6bTVsYUJsQjNmTDBIRzNnaTJkUjNIUzg1SXY3MHB5NXRfN1I1QXRwaWM4ejFDNDBVaFlqUjFUWHloLXZxNHdjQkY5SE0zX2YtbWhGS1JzeUlQbGFBLW9lQmpNb1g3ZUxVUHZ3LW1HbDFOSndjcUtFTnl3WHVXeEs5LVJRcm9WSjlBVGFkR0w?oc=5",
-   "data": "2026-12-02T17:38+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.39,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "ETFs de Bitcoin somam 10 dias de resgates e se aproximam de recorde negativo de 2026 - BPMoney",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQy1mZ2oxQUN5elNZTFNnNjh6Zl9KZ0h6SE9tNzkwVG9TRFZ3NEt0SjA2dnpXbmFpalp4RGJvZHhBOEN2S0hISjRzeTBoalFfVWhyOFZwZFdKU1lfNWR3VVIyZElxT3FlRGpNcEtCNG4tX212TlBkZ3ZsTkFIRGJTQ2VXQVRrcHl1M2FR?oc=5",
-   "data": "2026-12-02T17:35+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 5.81,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: recorde, bitcoin",
-    "sentimento positivo (+1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "ZAGH11 vende imóveis comerciais por R$ 33,6 milhões - Clube FII News",
-   "fonte": "Clube FII News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMFdTZlNJcnQ2OHM1MjRuSzU5R2k2WThjLUxydks1Sm15cGJyVkMyY1V6R3lsbllTWjFueVdWYW1LbDdiblVrd0xuSERIRVcwLWk3d1pSc01FcmpGNDN6UlA3bDNrOWlnZzItQXpRN0N4cTJZTXVnTmlqaFNRWVFGbzdKenp5dU85NHhyTm9lTS1uYXpGUHRsY0N0S3BrS0Q4?oc=5",
-   "data": "2026-12-02T17:34+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 2.07,
+   "impacto": 2.12,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
-    "publicada há 2 h"
+    "publicada há 1 h"
    ]
   },
   {
-   "titulo": "FecomercioSP alerta para impactos da alta do dólar no turismo - Diário do Turismo",
-   "fonte": "Diário do Turismo",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON09Oc1pjbm5HcUVPNVFCOVRnLVVrNnJTSGdWQVl0c1gyNWRvbmhxRkRNWTcxU25kODhuN1g0WmVNajItaE4xVVpVZmhjMDRzby1QNWNuY1BKQy1JUFNhVlN5aFdfZzlyMldkeDBaN3lCYXhvbjlkdThaSEtaVUhObC1pYVZtS3ROUF94bUQ2TEVhY0FBTEo3bg?oc=5",
-   "data": "2026-12-02T17:33+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 4.69,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: dólar",
-    "sentimento positivo (+1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "PF mira esquema ponzi com criptomoedas; Paulo Guedes tem sigilo quebrado - sentidohorario.com.br",
-   "fonte": "sentidohorario.com.br",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPblNlSnhyS09sRENjRm1YN0xJTkNNV1hhRmsxRmx5X2Y5bzdlSWJQRURlQjJmTGRsamttZlJESnMxR1RjeW9SM0VzUVhRUFNxd1lDWHpicXdKb3hnTlJjWDI4eGZsNWtlWWlDTm92OThQcXBkYkZ5UkR5QkIyQnRQUVY5OTlmSWNKSFhlTWNCOEYycUpnR2syRXRWY0RsbzctRF9UTw?oc=5",
-   "data": "2026-12-02T17:32+00:00",
+   "titulo": "Computação quântica e Bitcoin: alerta da NSA pressiona a criptomoeda - ISTOÉ DINHEIRO",
+   "fonte": "ISTOÉ DINHEIRO",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KZEQ0VW1pRXdDeUFqSGV5UE1PQWMzR0VaSDd5VUt0a0VtRlJCQXpvZnV5S0pYY2ljaDlTU29ISnFKdmlwSFFxcTlfcWNyM0YyWHBYVHl2cEFtUzg2VjhrYWxZZW9CQ1pLc2YteVpLVlpaVUg1V1E?oc=5",
+   "data": "2026-12-03T14:29+00:00",
    "sentimento": 0.0,
    "classes": [
     "cripto"
    ],
-   "impacto": 1.38,
-   "cobertura": 1,
+   "impacto": 2.96,
+   "cobertura": 2,
    "motivos": [
-    "publicada há 2 h"
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: bitcoin",
+    "publicada há 1 h"
    ]
   },
   {
-   "titulo": "Stablecoins de dólar dominam Europa enquanto 64% dos tokens autorizados pela MiCA estão inativos - Portal do Bitcoin",
-   "fonte": "Portal do Bitcoin",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVnbG1IaUEyVXlpTXoyUnAya2RSUExjRXBTd3NTMjc5OXh2M0IxTmltTVZHc2VPUmtmUXY1dnV5Um5qX2tiREpDZjNHZzgwOXBhWVBEVWpmaGFJNkxHQ2NRTEU5dTFUWkZqOVo0a2I0b1VzdXlhS3ZxSVVqeUtZUWx4TmVHZ0pDR1VDV2k2XzZUQU9SeDVaenUwaFdUY3U3a2tNY3FvLUdpNGlKQzJhSGMxczNWeWc3Zi1VMDFPZUNWdUtBQ3NhaE04a9IB0AFBVV95cUxORUN1eW1HbmVMTGpXak1YTFUtNHl4VHhRWDJ4aTVxN1poTVkxLU1lTkYwWTlUTnk4eWxRcWp0bjZrbUswdjBsSVZjUHk5dWp6cElGZ2xkaDBYaGlNQUY4RllIRzJhZ3hRSVhZd3l0OUJZWUVLQ0xvTmQ5bTRGZ2xLMDQ4OWFxU1FSYzNQSVFueEFqVE5VQnE1VEtubmRsRzR6cEpLc0ZROUtTN3RuZHZwSjJRa3NyTEVmLW5vU0hDUWZUR2xxbE9vbzVDM0prWE1T?oc=5",
-   "data": "2026-12-02T17:32+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto",
-    "moedas"
-   ],
-   "impacto": 2.48,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: bitcoin, dólar",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Ibovespa hoje recua após frustração com Trabuco e queda do PIB do País no 3º trimestre - Estadão",
-   "fonte": "Estadão",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWndIQ0xSNjhQcTJfbGd5VUtGRTBwbmh5NThaZW5fYjNRbnlZazNxVkpDT3BfUDJqUm11LV9YUjhjVGFkZjV3eUtKc3ZYUDFoRllGWVg1bS1nYjdtcHJzbTE0elZ6bWNjMFIxVXdwRXhXTjdvdmxmUlk0d1BybVMta2VDY0owWjBHYnhYOGlTZU9NSndwNW84U0o3N1JJVzZqeE9vdmljZHdPbE1kUF9wZGtnenYxc2VSaUJ4YWJTSnNMelRLb2ZLUVVpQnpCaWZ2dmhDdndhaGlIOVl6d1ktMzJlSDRwZ2dtaFHSAe8BQVVfeXFMTlczQ1c5andybExnUUFCUS1SbDZQMjNNbmR4UktpMS1EVy11Q3pHNEVNSHcxRkphbk5nNHJTZ1ZfTXpYLWhmMU1fN25vS2JaN0M1TXlzOEVUaVhmVmRjeEJTT25pai16Q1pCaXVQS0VudHpqYmdPUExqNWVVc2NNbVNMS2tzckhselZ0RkVIZkhEWDFMZXh3bXQzMk9Cd2NRM1UzdmEtbDFDVnh0SWNQRlZzejBadVlaenNWWEZySXdPeUY3R2t4eGVwWG04bXNQM1dTVWNFTmkyVXJXVVNIbTVBYzRHZnc5bW9CaVU0YzQ?oc=5",
-   "data": "2026-12-02T17:31+00:00",
+   "titulo": "IA vai colocar Bitcoin em risco? Entenda alerta que está abalando mercado cripto - Valor Investe",
+   "fonte": "Valor Investe",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQTVYOE9BWUFKeW02d2x1bW9YWXF6eDNvdnY5MklMTFlwOW9BRGp5S1FTOHl6S1NDVk9SU1Z3WDJ3TEZNRGhtZ2ZEM3RPaGFIUDdjTklxeV9nSDRpRk03X1dXajdodmFieEFxcHRxbHhfR0s2T0hXWjBxS3V3TVJHUmE4emJIRXhLOHd0ZU5kYU11SFVSNDdvLWV1XzBMb1VBMWxFMkhZeGxSeXduS0JHVzRtMkp2bTliS2FVbjFmRjYxWlF6cVlEOGt6bVQ1UDZydGwxX3lIWmxETjJmODdkaU15UGQxZ9IB9AFBVV95cUxNTUxBdk4wUlZEcjAwUm5GOGNUZHFMVDlJUmE0OF9YV2ZMalg5bUdKa2g2VXR4elFsN1p5N193N0hHOUVoTkZCcE1zRVJSUUhZN0NRNnpLSWU2c1QwbWViSDM5NU9wWkotem1lUkNFVnlad1hKMnFpT19UOUlfaEtzMi1YTEk1ZWRBeDVjeFl5b0xKNWdvZHBqeGQyMHUwa1IyQzdPX0RZdW12eXNwYTF1R2FvckxfTURUaDJLU0taSllTZTdabU1GUkhGMjVWV1pmYWlERVFOZndZYUxZeDlTcURLcnRVanZydlBzTER0RjBvd21I?oc=5",
+   "data": "2026-12-03T14:28+00:00",
    "sentimento": -1.0,
    "classes": [
-    "acoes"
+    "cripto"
    ],
-   "impacto": 5.24,
+   "impacto": 4.79,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: pib",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar - InfoMoney",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTE5R29KLV9Fb0R6alY4WTB1TW9HMVhnS0RDS2FLQWJDcWs1bVpTVkR5SEJLSTJsenh5X2pXSGg3MUZ6c2xyOHR4NC1lX2FMT3BBc2VMMV9pWnlNYVB6d09tUEV0OEVSNFhkUVRYMjRicjlsczRxclpxVFFHdnZwRHhkSWpVaHdTcmlSV2YtQmM4TkRCVlV3MzRVdFLSAaIBQVVfeXFMTVJFYzFtM25oanRmTzVtSjFjTmdWVFlYNWNBa0gwRnNpMjkwWHZpOHdYakdkQTdicERFTl96ZHIxRDh0NXoybGIyNGR2Z3dPS19IdEZYLWxicDU5WDc5OGZYQ1VNR0EyTlFaRE5IejlTajlERlNQYjZJYWdnNElJci0zQUFnWkxYUzVTT0JhQXZnU05oOE5ZbEM5aDBmWFo4cFlB?oc=5",
+   "data": "2026-12-03T14:28+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 4.79,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin cai para US$ 51.000 após EUA publicar alerta sobre criptografia - Livecoins",
+   "fonte": "Livecoins",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVGlTUTI2V1hHZkE5WmdWQm5TNlZiY3FFYnRiSldwM3lKaXJhU0UxWXR0dFVkdnJFVHdQaTVTOEhsM0tUZTFKcFFUXzdha2R3MDlOS3l1QjVpa2pVUFlQODFubXRXZ0VQVXB4QjdQRkd5VmRjMEhaYXR3VHJEcE1PcHgzOHFjclRzMDhjLU9Hb1JPME9wMThMYUx6ajXSAaIBQVVfeXFMT2FUc3dKODdjNjFOZC1kaFRBU0N0UGl6UTZVa1JvRUxreTZxdVJ1dmtScHoxMUJSZnp5Z0Vic01mYm5UN05EcjFUZkJpTmV2VENDRjRCRkhkTFRCMHRDcHlQWUoxbUhwWWlGczBzbVhkdUpoeHJDR184aW0yQ3lLLVpoelZuMXo1UmVzcFpXRHlSSlFuSzRZUTZuMTRIbVJ6amp3?oc=5",
+   "data": "2026-12-03T14:24+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 9.55,
+   "cobertura": 3,
+   "motivos": [
+    "tema coberto por 3 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "CVM define agenda de 2027 com revisão de regras para FIIs e fatos relevantes; COEs e finfluencers entram em debate - Seu Dinheiro",
+   "fonte": "Seu Dinheiro",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa1Zra1RGR1BHYXpjNVVrS3A3aEdvUmJGc3VNcTFWYm5DM2RLemc0QXREVU90OEJBbjROTm53X0FTM01oUndJc3A2dDQxTldLZHoya3J4ajhZaDRaVEdkaW5FdXl3eGNXc1dPc0huVW1ETU9iaEctV1hIYnhIQ0RNR2pB?oc=5",
+   "data": "2026-12-03T14:15+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "imobiliario"
+   ],
+   "impacto": 2.09,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Tempo real: Ibovespa recua com Petrobras (PETR4) e NY; dólar sobe e opera no nível de R$ 5,60 - Money Times",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEY0dtWGNFMS1yQWhYQlRTSS1rVjRmeVJMZ0szdlVhN1FTMzZqUFVFT0NlaUV3b0twaDVTWHlOWGRuNU43Uk5BUVhfcUc1bVduaElRT1U5dmZIUENhd2MyUTRpQmlTSjFDTTVsUUVJX3RfZjVvcEww?oc=5",
+   "data": "2026-12-03T14:11+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 2.5,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: dólar, petrobras",
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Açúcar cai em Nova York e Londres, mas cristal sobe a R$ 133,66 em São Paulo - Portal do Agronegócio",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTDFFU3J0dFFEb1hzNnJTWVB5UUtqbkl3WlVJcmNGelVDSk5rTy1aMGxYakNaMkQwQ09pbmxoVXI0OXVSRjJIdHJ2VjRoMzFmSVhyeWg2SWZSbEpZMk9kbFNhdW0tUEJjbm1nYndmZmluNWZEU2pLZmtLZUFfUGszVW5ZSklsLVNIV2JZTmxsOGRzUlVHTUtvT0hyelZ4NHJ6cEkxNnRtOGJ6TUJyU1RrLTJONlZZZTVRN3d6RDBHQ3FBSW5FOXhhQ1lIUzVudjFvSlRpRXRNX2x3elNibFJlWjQwSWFoVTNuSG13czNZWQ?oc=5",
+   "data": "2026-12-03T14:10+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "exterior"
+   ],
+   "impacto": 2.08,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin hoje: BTC desaba mais de 10% e perde US$ 53 mil após alerta sobre computação quântica - Portal do Bitcoin",
+   "fonte": "Portal do Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd25KQ3BLRDQteDZpMkdkMTJUdDRueDJPMEFRMDRYdHNtaGJSUXZJdnhKcEdpejNNaXlIVVd5UmI3bkFVZ0toQU91QUNtdl9PYVNlRnhLdzhDbXQ1Q3M1QUkzUWhSZmdkMmRkNkd5cDlJNURUTFI0MVhMck5DZnBvbjBUcFJsc0VlbXZhNVk0ZDhBZlR3T3k4X29tX0dwZTU1VXJyUFZUWXRDUG5oUnM1RmxNakY3SnNUMGptTk1JalBOYVNJ0gHKAUFVX3lxTFB4OTdSVi1WWUF3ZUJ4VE83Q2k4OWJSaHI4alJOYmxwZDJHTVoyaXJnVXlBU3NGTTlsajFRVVUyS0x0c25oRXI1SDFsTDdsMG5pSmxGdXk2b1BTSW1oM3NPLWN3cEdkUW9VZnF1YTlGSW1JTEFJMFl5aTRYY1JTb3ZGS2FYa3F2bk1fTWlNT0NSUUJ5Q0Z1TU80cjZ0SWVjd0pEWmRBTlBWNFkwdFl0dS0yekJicjNZZ1JKV2xkRm5mLUNpUG1XekNKMnc?oc=5",
+   "data": "2026-12-03T14:09+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 7.08,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: bitcoin",
     "sentimento negativo (-1.00)",
     "publicada há 2 h"
    ]
   },
   {
-   "titulo": "FII anuncia liquidação após desistência de inquilino; veja - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX1pNMTBuWmhya0RNX0Y5NUlvcFZfekpFNGU4U2NnTGIzTXFSSjBsN190Ql9qMTJ2V1NOb0tYQ3NWUEMwLU1RaWxDZXZJWXVHd2ZVb0NvZXFiYzFTclljNFZoUUpaV0lVV0Vwd2Qyd2g0NENrS3ZTclVFQmlNZjN0Vg?oc=5",
-   "data": "2026-12-02T17:29+00:00",
+   "titulo": "Dólar hoje sobe a R$ 5,62 com juros dos EUA e equipe de Trabuco no radar - Portal do Agronegócio",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPR1NWb1pJU28wUWJNdng3M2ZxT0ZVWW9vb09SY0pRbkZRZEI0SERqd2VyRjJfRFBncWJ6UlBpYmpsMnJJUWhFNmpuZTB3anc5by03WXJTdWp6WDJac3lOSy1acXN2WXIyb1h2Y19PTlJWRVFtYUdYMldMLTVNR3N5NUJHMHRDZndoZGdscUZZSkV2cEtzU2tWeXhLZVdjY1c4R1B2VUNrckxtVG5xQXdfTE54Z2ZhMmtBRWRhRTVVUE80TG9tY3ZJTDN6Mk11cllQS3RWQXRKdXRSWjNkRGtpbg?oc=5",
+   "data": "2026-12-03T14:08+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 8.73,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: juros, dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Ibovespa recua na abertura, dólar sobe a R$ 5,62 e bitcoin cai mais de 14% - Portal do Agronegócio",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWF6M2FTQi1fTk9hVTdBTFZqYS1VbDVRV1VRMXk3ZDJnbTV3TjN5SnVlSHNGQkM2LU52TG5FalhDWnpYT0ZibkdJT2w1Q3hjSW5lT0JDakFwRTUzejlhR1FvZ1dpSkhLSWt6TGQ5eHZRMl9NNmlZTTZRUE1KTzdZUEk3VmJXVWFfNW5IWDRlVmpsQTBZb3lhbWRJUHhFd1V4OUhidllhMGhnZlZWMUpwYmdEWjNQRG5Na0Z1ZFROUTd3US1HZ1lYMWc4MHZTRnNoUEhFVnhxOVRiWkEzdjN2bw?oc=5",
+   "data": "2026-12-03T14:06+00:00",
+   "sentimento": -0.33,
+   "classes": [
+    "cripto",
+    "moedas"
+   ],
+   "impacto": 5.11,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: bitcoin, dólar",
+    "sentimento negativo (-0.33)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin (BTC) despenca quase 12%, perde sucessivos suporte de preços e arrasta mercado de criptomoedas — e o motivo é este - Money Times",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaHlpNjJ1V0R5WVJVLVJZY08wc1RfdHdQem5zaEVVeXc2SDlMVmdXVVlHcFE4OUNRNUZPd1pXeGxSMzE3ZWR5cnpERUhnb1luRWhUY1NFTmlRVmxFT3paUDdYcURDcU9oZmpMWDJIUWdldG9RYXVmZEh3aFBJMWIxR3ptUWRwY0JzSGh3WjFGSU9veGI2XzhXX2M1NFl0TEFGVHdWYVZTTHN6VkI4RVZ2STVIcmEtWTN6S0pNc1hNb1NUS2h4N3JJRGRmRGxyZkc4SVBQOE9HUVFFcThsVVh5R3lR?oc=5",
+   "data": "2026-12-03T14:01+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 4.69,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin despenca mais de 11% após alerta de segurança dos Estados Unidos - abc+",
+   "fonte": "abc+",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVhXTnJKUlVubmJ3dkNRRGxJeTNQRkVBVFdZRXNFZWFZeVZrUjhjbUFMQl9pSGNZZzRyMG5fVWtLMnRIUTV2bTVibU9TazFQajJMTTBCckQtZDdtYmQxQTQ2V0wtMEUzaVVtVUN4SGhrdm14QXpjTlVSbjFaWTJsZmNoWnRMbzRKOU9uTHlNa19LRFRVQ0ZiSHN2TXZwMnozNmp4UWJiczc?oc=5",
+   "data": "2026-12-03T14:00+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 7.03,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Dólar sobe com valorização no exterior e espera pela definição da equipe de Trabuco na Fazenda - Jornal de Brasília",
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON19iWGFwQ3daVEVHemw3RTQwc1hfZFVxQUpsa3JyQjdxbFRjaFJyT3N3RXppODlSWDlSbUZ1Z0x3TWxyQzF6TUhvMklIb3VXUktLS1NVOUNrd2RvblkzN2Y1Q1lMNU5aZWVBZGp4bjdFUTdNR0MzMXN3eXdIMEtfMHJ5Q3RyTUk5RjdoMjdlbDJqZkRnYmhJa0FwSmNLREQyamZHOEU5WlRQa3l1X1J2R1dSMWNoM3RERlQ3VTNkQmlGTmRwM2UzUXlGa3lwWkpjUGxVTXpMYnZWQnJGZXc?oc=5",
+   "data": "2026-12-03T14:00+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 4.68,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Quer ganhar mais com FIIs? Analista sugere parar de mexer na carteira - InfoMoney",
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHprY04zcFo0d1RBSjViakRtMVZQYUpjTlBQcW9lTGNIRWpQOG5Yb01SbnBQT0NBRVdZeVMtNGIzdU9SZkFaTHBGUXJPWWxGaUR4eFFnamFCMEFSTUdNQ0hpZ3Rycm5mTEVGZHozc2R2Y1JKS1dvdzFDbGRoQnZJN3U4NlZBZXdoOEkzUzlOZGowb1hGbnBKbWpvbUpGTDNBSldVRUR5RXBVRnhBYUxpTTBn0gG3AUFVX3lxTE9ldjFKYVQtRXFSeFlidm9xVGRndC1UYUd5M01raVpqaHNLUlNXYTZRN0ptQm1qLVktaElmSDBSbzdLb1JIdm9ZVzFDTzVtVHhiUXdRMUFzZWcxVEs0Y2M1RmJmbV9JNEY0M2JObzlWYjh2eEhtUW1vN3B5bjFkZm9VMXJ5Z1gwc1JRLTdvTUM2dmE3TkJ0dGkwTXppMG9tcEt4aGZlTHMydmo0WkoxdFNGRVRqUERacw?oc=5",
+   "data": "2026-12-03T14:00+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "imobiliario"
+   ],
+   "impacto": 4.13,
+   "cobertura": 1,
+   "motivos": [
+    "sentimento positivo (+1.00)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "KNCR11 reduz dividendos pela quarta vez seguida; veja - Suno - Investimentos Inteligentes",
+   "fonte": "Suno - Investimentos Inteligentes",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZzJaTHp3a0d4eVVWQ1F2TmlDZDRZdE1ZUUhCN054bVFzeDZ0MXdLSnJtTEtfcFo0SXNzaXNnaXZJdG05Yml1VVUyY01MNy04UDN2bG9hd2RwNEk3R0VFWEcxS2FiQU9lTlNtWm1xS3g5U1N5RGZGbVdpSGdldkUtT2JSWmxsNzRCQ2dmdHd30gGOAUFVX3lxTE1nMlpMendrR3h5VVZDUXZOaUNkNFl0TVlRSEI3TnhtUXN4NnQxd0tKcm1MS19wWjRJc3Npc2dpdkl0bTliaXVVVTJjTUw3LThQM3Zsb2F3ZHA0STdHRUVYRzFLYWJBT2VOU21abXFLeDlTU3lEZkZtV2lIZ2V2RS1PYlJabGw3NEJDZ2Z0d3c?oc=5",
+   "data": "2026-12-03T14:00+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.93,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: dividendos",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "CVM define agenda regulatória de 2027, que inclui regras de FIIs e COEs a finfluencers - Money Times",
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OY01yVl9XM1cwX2tXSTR4R2tVbzIwdGJhbzZrZFUwZkRJYm1yN0EySTZrM0hPblo3VDlobzRNR29rNWNHSkJjWGozd2x3eS01bDhfczhDYk1Bb2xxU0d3REV6WTJBX0VVZGxUQ3k0ZlJEeWJQTzhNblp4Vy1JZw?oc=5",
+   "data": "2026-12-03T13:59+00:00",
    "sentimento": 0.0,
    "classes": [
     "imobiliario"
    ],
-   "impacto": 1.38,
+   "impacto": 2.06,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Investimentos em créditos inadimplentes podem crescer 25% em 2027 e chegar a R$ 7,5 bilhões - Monitor Mercantil",
+   "fonte": "Monitor Mercantil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEVRTVB3NEtTZ1FCcG1XY0s1VVRLc3drNTZlZ3A3TkgtS3BQWVkyRDBpWGN4a1NlanREeVBCLUx0SEhGUF81cHc4OVhJcGwtbEJ6YldaMnpMaW5fZUhDVWlfUXVHcGNQcVNucS1DaThkQ1dZQ3RpTkNXUnUwYWUzVm9Bbk9KQnFyeGl1RkRBRlJva2RQb3Y5WGprcVF3cGJrN0dPQUZ2Nzc3R01DMkRMS2NiOWZ1YTJiTXZRaFV3?oc=5",
+   "data": "2026-12-03T13:57+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.37,
    "cobertura": 1,
    "motivos": [
     "publicada há 2 h"
    ]
   },
   {
-   "titulo": "Personalidades do mundo cripto lamentam morte de Warren Buffett, crítico do bitcoin - Exame",
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzdVS1VjUTNkWUFBOVllWUswbXpmSUlTR0d3YWpicUtnSG1KUTBSNVpVcGhiMDhuTVowUVU1RExrNmRMU0x5YktIaWw3dF9ES3lzYVRQbWJPQS1tcVg0SzVDdV9oQTJYSUFrZVJ0LUN3RGhWTUpWTDc2ZU5UWVh3UlpHbUV5d2FxblA3UVRuX2Q2OExlZWFjWEVwZlp2WlhDQWYwNGk1QWxTQmRZYXgzOWJrWmpEaW1G?oc=5",
-   "data": "2026-12-02T17:26+00:00",
+   "titulo": "Criptografia sob ameaça espalha pânico e bitcoin derrete ao menor nível em mais de 2 anos - CartaCapital",
+   "fonte": "CartaCapital",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE40OURvUVU5N0RjY05paDh0SkxJeDVCZ3Y3UC1SS3IzU3gyaFpZaUh1blY0V3lKUEhFQWNqaEszbThpVkJLR1lPUlc5SEh1U0NJdEdVNFhFcllKLXZ2Q2txeHhNSTNsOGhBRWI0OVk0NWt3WGRXWkE2cVVYR2xjNXBOcVUwQTN6RVRCdVZOdW9pUzVNaTJHWFZkLWNCRjNHeE1kMGRDTjJuTXBuYWhmS0h0WEl1R0xQN3NFVi15dkZ6NXZ5dGRrT1o3MA?oc=5",
+   "data": "2026-12-03T13:56+00:00",
    "sentimento": 0.0,
    "classes": [
     "cripto"
@@ -740,225 +884,117 @@
    ]
   },
   {
-   "titulo": "16 anos depois, o plano de emergência bitcoin de Satoshi guia a resposta quântica - Cointribune",
-   "fonte": "Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGswczBaN3lodUVNTUNBNTg5SE9ib3dFRVpLZXIzVTBJZUxDaEVwMENGekFPdVJPTHVKd3VYWDZJYjBYSHQ3aHZaWG9KM0JNeTFXZzZVbWRmanEtTm91MHhNQ2hjckRQUi1QQ05aU2ZlT0NQQjRNeFlfRGpMZVA1eGRoNkdSSE1BWG5mLU94aGVuUnBOLV9qN1RmVHp4N0JIcl9DaGJwU1JXSmF4SVVjX2hjc1lmZw?oc=5",
-   "data": "2026-12-02T17:15+00:00",
-   "sentimento": 0.0,
+   "titulo": "Criptomoedas desabam após apelo dos EUA por criptografia avançada - CNN Brasil",
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWhKcmZoTkJGY05UWERabHd4VmItZzlZVURIeU43SDBORE4yQ3cyQm1EVnlSbFRETUotS0t1LVhkVEVwYzJjaWtYUTRYXzZxQnh0TFVlMTh0dW9QUTNkNDJyUE5OOXZibzFjSjRpb1VQdGd5X3M2OUl2N05XZWV0LUt1c0x1c1RYM1ZuODItUUpTaW5Ra3hRVENXd2R2OE54WEc2UEhldUNVZE01ZmFhSWhuaGR4ZFFlZ01jRU53?oc=5",
+   "data": "2026-12-03T13:53+00:00",
+   "sentimento": 1.0,
    "classes": [
     "cripto"
    ],
-   "impacto": 1.91,
+   "impacto": 4.11,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: bitcoin",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Bolsa tem queda nesta quarta-feira; dólar opera em estabilidade - G1",
-   "fonte": "G1",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUhIdVhWLXpLOFh1SGJYeTVYWnZvRTJiV1NLNnJYX3NsV0lXOEpwUkN1N3NndkVleDhqeEtFWFFXdnBFMVRLc0RIV09lWWZmZG1ZdXpqSUZ0endQWnQ2SFNQOHBZN3FZYXA1dVZ6b3Q0dEZ6VEZ0MnZBWUJkR2cwZVVteXo5eW0yNUlCckpLNDdSSmFIMEp3ekhzZzhQOC0wSGVKd0E2VzlfQmo4Qll6UllrZFBGaVHSAcYBQVVfeXFMTWgwYnFwVzdZNjMzYmFkTHI3S1g3aFlRSWdLQTNFVnJaRkVlbHVFMGxsZ3BFd3J0bUswSkx0c0xCY3hjTGtLUXBjSG5NWGJqdTh5bVlKZVQwTmctcHA1Y1FmdnFTN0gxT1c0bFh3bFJyaTBYWFZBWngtRW5DOERBeDRJcko1UklFekJjS0xXYngtbS1jNlJuR09pcTktdDBmTUFzenVGNFpWeERwcHJPdmhUanF3VUpESEd5eGNFakgteUt1M2Vn?oc=5",
-   "data": "2026-12-02T17:13+00:00",
-   "sentimento": -1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 4.62,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: dólar",
-    "sentimento negativo (-1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Após venderem R$ 600 milhões em FIIs, estrangeiros voltam às compras - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeTFDSE4yZERnZXpHSG5ObHJmZGhYOElsNi1sU1l6d2c1a2JRejJHRFdfMVZKU1A1VE5KUDlDVnBxaVd2TktfamkxT2kzSFc5RkRzcHNsYUV1TXEycXB5YjdJQ2F3Z3lnQ0hPYldzTWpVQ0ppa01uVzBieE9KODRjaXhhU0I2dw?oc=5",
-   "data": "2026-12-02T17:08+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.35,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "TRBL11 conclui venda de três imóveis por R$ 526,67 milhões - Clube FII News",
-   "fonte": "Clube FII News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQlQ2ZXRjSV8tWk95eE5xaHZ2akhfYk91REpPUGJTaUpzVjhfRGRZZE9kSjdQQS1JdlduQlZGVjdsV0tjZVBxd2t1TmNtcDllZC1FdjlKcTR3UFFMaGxyZklxVjJGakJPSXJ2NVFGNy0yTGhKb1RGblFwTnRuQUNGQUlRX1ZTVUhoRXotU0wtRjNyYnhnaDRLSnpsYXBubVE2cDRza0hTOGZOdHc5cC1r?oc=5",
-   "data": "2026-12-02T17:07+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 2.03,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Nasdaq recua quase 1% com pressão sobre Nvidia e dados de emprego nos EUA - BPMoney",
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMW9McHNxbjNCdnBGRHlNVHcySEc3NzVXam9YRW5ZYnpXcU9PYlZNMlVKZUdOcTR4Vm9sVkZwWlo0VWlxWXd6SXdJZXVOSGkwS0tIZGhVcDdmRzUxSnEzZHN4end1Xy1hSkNqYkRBS3VqRWxWaTlLNU01VlY0NUxia1pOYy0yRjU5cVpad2dNM3EtbDJfZENZTllCazhhTWR5TWJ3?oc=5",
-   "data": "2026-12-02T17:06+00:00",
-   "sentimento": -1.0,
-   "classes": [
-    "exterior"
-   ],
-   "impacto": 4.06,
-   "cobertura": 1,
-   "motivos": [
-    "sentimento negativo (-1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Estrangeiros voltam a comprar fundos imobiliários na B3 - Suno - Investimentos Inteligentes",
-   "fonte": "Suno - Investimentos Inteligentes",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXBwTmc5RldWVDdXREs2dzNQNGgtTkxGS1B0LTlkUnlueDQzX3RTeTYxVnN2aEpqYTdkeFdPd0tqODJnbk5rVC1tOVRoRUsxRXpCeVNuMnl1LTdlaEVUbC1QdThudUZrQjFRdkMya3k2YS1qZW8yNWdOandYQWJyUTJUWEdOY0hXVlHSAY8BQVVfeXFMTUY1SnVhLTVOdnBvWktNTG8xSGFJemZqTndjQWcwTXlCOGVxMUxDNndXZ1dPNFJIQVBZc0VvV1hveHg4Y1F6WVlZTGVERkJjcHdvQTZ6M011ZU1CN2hiX25aOTZtaVQxVUlDZXgxWEcwY3VZWkdBa0YtMzgzY3ViVVMtYzFnZ18taXNLWDdMQ0E?oc=5",
-   "data": "2026-12-02T17:05+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.35,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Veja 15 fundos imobiliários (FIIs) para ter na carteira em dezembro, segundo a XP - Money Times",
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMjlWUTBmaDJlMFpCZnFPYkhUX0RLTGtZUXJtcF80QlBGTnRLNU5lTTlXZHNZTUFGWmdPRW1oX3ZENkZrWEZDWktLYnlfd1g3UEVGd1AwbEhuem9rdkxFcGYwSzVGX01TMG03TmlSTXo4OG9EQUI2enlxNm5IbHI0OEEtSHE4dy11NHJWa0tHbHFkakxlT2FwWlA2STVNbmZRUzlRUGhQbklid1dBcDhzWlUwVE8?oc=5",
-   "data": "2026-12-02T17:04+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.35,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Preço do Bitcoin se mantém em US$ 59 mil enquanto bancos correm ao Fed em busca de US$ 99 bilhões em dinheiro - CoinMarketCap",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBybUMxbnU1LW9mY05LWWUyZHF0MG8yYVEtX0doRldianRWaXBIZkYwdG40SlBVN3lCZ1B6dDRsbWpXX1dDSlR0SVZVeGxXekZ5WlpGTTdKbU1ydEpaaEtOb09PTjFuUi1ONldadXJRdTNER09hS2pPLVdETjE?oc=5",
-   "data": "2026-12-02T17:02+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto",
-    "exterior"
-   ],
-   "impacto": 3.51,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: fed, bitcoin",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "BYD homenageia Warren Buffett após falecimento do investidor aos 96 anos - AutoPapo",
-   "fonte": "AutoPapo",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzhOdks2d1V0aXl4SmVJdDlsNjlER1dPY00xa3BGZlBVMlJFNzZGN1A5TUR5d0lwVng0NVRJLTB0R0dPM3RJM1VkYU5hWEZDMmFRZ2hfQWJ3UGk2YzhfTFU0cExuYndTWl9rTXpZU3hZamljWE9vMHB4UE1nUG8yYVRVMktCOUkzV2lIU0tiaUR5NTNleUI3a19fSFpNQ3U1TEdmYW1n?oc=5",
-   "data": "2026-12-02T17:00+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.35,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Dólar avança com expectativas de alta de juros pelo Fed - TradingView",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzdzZ2OTVueFF3cS1ael9aMHA4NHNndkJEc09qOG5hTHI1cjZOLWw4Ri1CYVFaeWkxeldkS0YyMENfY2R4czNmYURWMERxOEtZMFRrdm1GSkNKZlhKekVEeVRQY3Jqb2JKYVl5OTNURS1jRjVSeW5v?oc=5",
-   "data": "2026-12-02T16:55+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "moedas",
-    "exterior"
-   ],
-   "impacto": 7.24,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: juros, fed, dólar",
     "sentimento positivo (+1.00)",
     "publicada há 2 h"
    ]
   },
   {
-   "titulo": "Descubra quanto o HGBS11 vai pagar de dividendos aos cotistas neste mês - Fiis",
-   "fonte": "Fiis",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxbkFKREwzOFkyUE92ZjZ2Q2ZhX3JWQUNkTkRYMmlEeTNBc2ladEIwSW0yb2c2d3Y5MEhFRlR5R1NKNlZybG1ZYWFjVzU5dVVRV2ZMWHE5NXZBMkNYSEhZYkoxWG92VW5vR1FqYkkzeHJYaHhELVE?oc=5",
-   "data": "2026-12-02T16:37+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "imobiliario"
-   ],
-   "impacto": 1.85,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: dividendos",
-    "publicada há 3 h"
-   ]
-  },
-  {
-   "titulo": "Desaceleração da economia acima do esperado pesa no Ibovespa e contrata fantasma para 2027 - Seu Dinheiro",
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORUZOOEQwSVBibkpvVF9PRW4wbzJlNUVBRUg0U3JzamFpeHlQaTNyNXJmZWg3OVdHV2t2bVpqSHY3aENWRkFEM25jdk13RnBQYmlhRWQ3QmxzRk5wak5mbS0xWE1QMGxUVmVBVTJhaGxSVVplRXZCY3o4NnVOamU3elJHYnpnVHZhdldyNTM5c25XclAxT3R4MmF2cXBiYlJEdmpMa2VjWHpSSUxITDJMX1NTSlZGdXZiMGFqZkpRQmQwQkZMRHpsNG5JS2VXRnFFUFJSZm1ka3JhQQ?oc=5",
-   "data": "2026-12-02T16:35+00:00",
+   "titulo": "Simetrik aposta em inteligência artificial agêntica para mitigar perdas operacionais no mercado financeiro brasileiro - Brasil Inovador",
+   "fonte": "Brasil Inovador",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMmFjRDN6R3NiT3BmaDZVR1RRMndIRUkyVDJjVk8wdFNXOXI0a3RhR2xwbUVxNzF3bWRyNXBhNDZzUlVSTGtGc1ZfT0hOalVuNm12bGF1Rk5RaE81bmphRndpb2xVRlhmdHdnUExuMmE3MnAwaGttczVBV2xrdGpXbE9oWGQxUWNSY3pPOVJZSkFlUTFJQU5KOHVTVm1Ec3ZtSzFWZUp6Wm9xd2tCY2R2R09OYkhfTGlad1pRR2FXdEZFMko1ZWYwMUJSWVpzM0xXWUV2SHc1TjJ4Zm04U2txVWJn?oc=5",
+   "data": "2026-12-03T13:50+00:00",
    "sentimento": 0.0,
    "classes": [
     "acoes"
    ],
-   "impacto": 1.32,
+   "impacto": 1.37,
    "cobertura": 1,
    "motivos": [
-    "publicada há 3 h"
+    "publicada há 2 h"
    ]
   },
   {
-   "titulo": "PF mira fraude bilionária com criptomoedas em Porto Rico e outras cidades no Noroeste do PR - OBemdito",
-   "fonte": "OBemdito",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYlZlNmFwVVkxOHBJQ2dYSlRCN3YtcS02b1M2a2JCT29meENLLU5pc3ZHcGFvU09LUTBua2NDaWRLTlRpOGZEQmJOX0c5bEFNUXZzNVA3TkdFVkEwYWJPNDY4bG5aaVd3ekFqRVNGUGZoWEV2SlNYMnBtaTlGdVREbm5nQ2pCX1dT0gGOAUFVX3lxTFBlLTlaczE5dVAtenhia1Q4MlhnUHdETXZyQVp6RG5Qak1uc0NhWllFdTluTGg3RDl2UHVkUEZNTExFOEdReXJFQTVObVBRRWpBLWc4Nm1KQlQzbi1Ub0NuT3BVUUlMNkFNTG4wOFBTZ3FTQWl0SkhDbWZuYzlvQTVuZnF1VGEwZUNwWm1FaFE?oc=5",
-   "data": "2026-12-02T16:35+00:00",
-   "sentimento": 0.0,
+   "titulo": "Queda do dólar muda preços da soja e expõe custo dos fertilizantes para o milho safrinha - Portal do Agronegócio",
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1JnZTZHTmN1a05xUkhuMzdUWmR5TjduZHd1aWJDWGhFMzQyRkowWXZHa3dtdHAyWFNJLTZLWFBiQ2RoUE9ES2pUZjR4NDc4V3lLQktZS0ZvVWM4SjdfSHpGQlY0MGxJelBOMmV1aHotNXFYZzlUTFJqSVN5Q25QUnRqY0tjSWhUUnVYb2FVRjlod2pweXpOYVZfV3pWTGFpYVI0b0JXbzV0UDlCMXRXOGRNMHpDbEc4X3Nxc0UzR01yaU0xUGNwR1ZSQlVqVUY1ck1qbEJfOUVNT1VlNnpCci1aQnhKUEUzWk1NZGVYTXFrbXVBRThv?oc=5",
+   "data": "2026-12-03T13:50+00:00",
+   "sentimento": -1.0,
    "classes": [
-    "cripto"
+    "moedas"
    ],
-   "impacto": 1.32,
+   "impacto": 4.65,
    "cobertura": 1,
    "motivos": [
-    "publicada há 3 h"
+    "palavras de alto impacto: dólar",
+    "sentimento negativo (-1.00)",
+    "publicada há 2 h"
    ]
   },
   {
-   "titulo": "Ibovespa e Dólar caem - - Folha de Campo Grande -",
-   "fonte": "Folha de Campo Grande -",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EMUM0OGVmWEhnZXE2UGwyTFVJRkt3R2tjMGNFeEZsNS1VN2dMUzB5eUJMcFd5ZjI2TnpNUU1pcUMxZGFQWl9iQ0xtay1ncTdjQnNFcFJjaXR0OVh5TXJ3cDYzM3gyN0RkZDEtR2lLcm1ZZw?oc=5",
-   "data": "2026-12-02T16:33+00:00",
+   "titulo": "Ibovespa cai com pressão de bancos e Petrobras; dólar sobe com ajuste fiscal em foco - Exame",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZnVaalVheUFnVmwwS3Y0ZS1tbkdGbXVQeERpellLQTBGMk5rUWd0V2M0UnlaZ0NMbVdOejdnS2l3Mk5xT21jME4tbXNfZXhZem9ILVBVbll1bHRjZ1JWYUZuOGQwUURfX0d3?oc=5",
+   "data": "2026-12-03T13:47+00:00",
    "sentimento": 0.0,
    "classes": [
     "moedas"
    ],
-   "impacto": 1.85,
+   "impacto": 2.46,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: dólar",
-    "publicada há 3 h"
+    "palavras de alto impacto: dólar, petrobras",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "KNRI11 lucra R$ 26,5 milhões e reduz vacância; veja quanto - Fiis",
+   "fonte": "Fiis",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oakVVNHZ0aG9FWWxGNDVLSVlCQklia3ZZWDl6NkQ0eDZjTUZScjFNNC1lOUV5OWNQcGdVdEMxWmNDNldyYWxldkh2YTUzMi1UdmRtdWw1ZFd1QjhnclZDTWYzS3dTUF9TSHhQMjZDZWEtY3lQRjlWZA?oc=5",
+   "data": "2026-12-03T13:47+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "imobiliario"
+   ],
+   "impacto": 1.36,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Dólar hoje: câmbio abre com alta de 0,52%, segundo o Banco Central - Revista Fórum",
+   "fonte": "Revista Fórum",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoSGtGa2EtN2l1T0ZUUTVHOHFfajlPaVFBYVg2VHVpZzBrYW0tS2o3WVF6VURJWkpQamRPa2QtNjROc1BuTzVQV0tiUmtEOHlfNV9UMkhNYTdqcldGUDBDZkFPYU5iZGFNSWJ1OS00czhqeDYyU1c4?oc=5",
+   "data": "2026-12-03T13:42+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 5.71,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: banco central, dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin cai com alerta quântico da NSA, mas reage e testa suporte - ADVFN",
+   "fonte": "ADVFN",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXlGTjZYVjJETVkzZEpkZThqZUFnbmRMVVpUempPWlhDMXlrZnlKVUtjeEdqOVFCeWRPYmJNUUhvUGxuc19tVHMxNUJRZXNWTFhGMV9JbUt5Y00zci1MaGxwdldyT21ZazVHMC1MbE5oUThQSGdGNm5TNHh1enhLbnRhZkVrU3NYTklUUG5kLVp0MHI4YjQybWRwRTZRY3h0NVE?oc=5",
+   "data": "2026-12-03T13:41+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 6.92,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
+    "publicada há 2 h"
    ]
   }
  ]
