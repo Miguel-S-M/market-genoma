@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-07T17:53:08+00:00",
+ "atualizado": "2026-12-08T09:01:38+00:00",
  "regime_atual": "lateral",
  "indicadores": {
-  "retorno_20d": 1.2,
-  "vol_20d": 28.2,
-  "vs_media200": -5.5
+  "retorno_20d": 0.2,
+  "vol_20d": 28.4,
+  "vs_media200": -6.4
  },
  "serie": [
   {
@@ -604,7 +604,7 @@
   },
   {
    "data": "2026-12-07",
-   "fechamento": 170506,
+   "fechamento": 168867,
    "regime": "lateral"
   }
  ],
