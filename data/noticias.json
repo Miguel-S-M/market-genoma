@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T03:57:22+00:00",
+ "atualizado": "2026-12-10T04:28:04+00:00",
  "destaque": {
   "titulo": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom - iBand CE",
   "fonte": "iBand CE",
@@ -9,16 +9,50 @@
   "classes": [
    "moedas"
   ],
-  "impacto": 12.49,
+  "impacto": 12.21,
   "cobertura": 3,
   "motivos": [
    "tema coberto por 3 veículos",
    "palavras de alto impacto: copom, dólar",
    "sentimento negativo (-1.00)",
-   "publicada há 2 h"
+   "publicada há 3 h"
   ]
  },
  "itens": [
+  {
+   "titulo": "Iuane japonês se aproxima de zona de intervenção com dólar em alta após Fed - Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQlRuVVEybTJoVFpyRlRXUWgzR0YxeExpdTBoa0ZSRDR6Ykk3dGZsZlFyMHFhbmEwTEZTd1poX1RtanhuTDBEcDVqN3RPSlRWZmx2dzNHV0NFMVBtcTlBMVVFc2Q0ZV9XZHAwSXhWb2tYZWNpaFg3czlucEV6YVhwbGllNEFEUVVTdWtjWkE2QzV4YThyRnVzLVNCbTktN21ucEsyUFZ1N3NhQTdaSW9FbkxsYW9ISmp0d3NRQ0pJdU9yZw?oc=5",
+   "data": "2026-12-10T04:05+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas",
+    "exterior"
+   ],
+   "impacto": 6.76,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: fed, dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera - Valor Econômico",
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
+   "data": "2026-12-10T03:42+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 3.74,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: copom, dólar",
+    "publicada há menos de 1 h"
+   ]
+  },
   {
    "titulo": "Bitcoin hoje: acompanhe ao vivo a cotação - GZH",
    "fonte": "GZH",
@@ -28,11 +62,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 2.0,
+   "impacto": 1.95,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -44,10 +78,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.43,
+   "impacto": 1.39,
    "cobertura": 1,
    "motivos": [
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -59,12 +93,12 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 5.96,
+   "impacto": 5.82,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: recorde, bitcoin",
     "sentimento positivo (+1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -77,12 +111,12 @@
     "cripto",
     "exterior"
    ],
-   "impacto": 7.66,
+   "impacto": 7.47,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros, fed, bitcoin",
     "sentimento positivo (+1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -94,11 +128,11 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.75,
+   "impacto": 4.63,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros, inflação, fed",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -110,27 +144,11 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 3.06,
+   "impacto": 2.99,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros, dólar",
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "Índice do Dólar dos Estados Unidos mantém-se estável antes dos dados de inflação do CPI - www.tmgm.com",
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1BvMzExSXpEeHNYXzZ2R0piaFEyOXFCUGQ4amhrb3ZvRG9MQmpMcWx2cHYtMW5wM181b2ljVUt5dVlnTTJXSzBESnduWHlXM1lVN2tHSzZNdGtPSEFQNWZodEZBWm4tRENta2JqUDNVTTdlMm94aWRNLWpPVW0tdkJkQ2JCRXhZdGUtRE9sVGNXUk1KdVdBcktBaUdmbEVjaGdOTzN5N0ExU3lFTlhiczNac1pBWlRBVDA2NG5JVXAyWXp1aVNwUUJXM2NRdw?oc=5",
-   "data": "2026-12-10T02:28+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 3.06,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: inflação, dólar",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -142,7 +160,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.08,
+   "impacto": 2.03,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -158,7 +176,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 1.38,
+   "impacto": 1.35,
    "cobertura": 1,
    "motivos": [
     "publicada há 2 h"
@@ -173,9 +191,26 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 1.38,
+   "impacto": 1.35,
    "cobertura": 1,
    "motivos": [
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Binance prepara proteção milionária para o bitcoin diante dos riscos da computação quântica - Estadão",
+   "fonte": "Estadão",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdzR3dkZtWV9rdHNvYWtiZW9RVENsd3M5R0JOZ09JdWM2akFYZEFObWxyVnNQTG1OVHh6ZHpUNVEzc0dpdlpmbXNsVzNXVWRqemJad3E0NkxGRm5pcGNGb05IVlUwLWNwM2lkeFV1dV9XRGNJRk9pVzFMd045N0tjVTY3QmJSaElhUTlaWS0wdDlqVzJ6bTNHTVJnN3hRaFJqZW9fcXVHd00teVBWazZGZ2F6b0VPY2p5MHdTVjh5UWtFa1ZaSGo0LVRyZDMzWnlkSVYtWXZudnVOQk9ST3Vn?oc=5",
+   "data": "2026-12-10T02:15+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 4.57,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
+    "sentimento negativo (-1.00)",
     "publicada há 2 h"
    ]
   },
@@ -189,7 +224,7 @@
     "moedas",
     "exterior"
    ],
-   "impacto": 4.67,
+   "impacto": 4.56,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: fed, petróleo, dólar",
@@ -205,13 +240,13 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 12.49,
+   "impacto": 12.21,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
     "palavras de alto impacto: copom, dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -223,10 +258,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.36,
+   "impacto": 1.33,
    "cobertura": 1,
    "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -238,11 +273,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.88,
+   "impacto": 1.84,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -254,11 +289,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.87,
+   "impacto": 1.83,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -270,13 +305,13 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 8.38,
+   "impacto": 8.2,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: juros, dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -288,7 +323,7 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 1.33,
+   "impacto": 1.3,
    "cobertura": 1,
    "motivos": [
     "publicada há 3 h"
@@ -303,7 +338,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.91,
+   "impacto": 2.84,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: fed",
@@ -319,7 +354,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 3.96,
+   "impacto": 3.87,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros, fed",
@@ -335,7 +370,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 8.29,
+   "impacto": 8.12,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -353,7 +388,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.31,
+   "impacto": 1.29,
    "cobertura": 1,
    "motivos": [
     "publicada há 3 h"
@@ -368,7 +403,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 1.96,
+   "impacto": 1.92,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -384,12 +419,12 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 4.36,
+   "impacto": 4.27,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
     "sentimento negativo (-1.00)",
-    "publicada há 3 h"
+    "publicada há 4 h"
    ]
   },
   {
@@ -401,12 +436,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 6.39,
+   "impacto": 6.27,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros, inflação, dólar",
     "sentimento positivo (+1.00)",
-    "publicada há 3 h"
+    "publicada há 4 h"
    ]
   },
   {
@@ -418,12 +453,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 5.35,
+   "impacto": 5.25,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: selic",
     "sentimento negativo (-1.00)",
-    "publicada há 3 h"
+    "publicada há 4 h"
    ]
   },
   {
@@ -435,7 +470,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.91,
+   "impacto": 1.87,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -451,7 +486,7 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 1.27,
+   "impacto": 1.25,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -466,7 +501,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 3.3,
+   "impacto": 3.23,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: selic, dólar",
@@ -482,7 +517,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.27,
+   "impacto": 1.24,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -498,7 +533,7 @@
     "moedas",
     "exterior"
    ],
-   "impacto": 3.29,
+   "impacto": 3.23,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: fed, dólar",
@@ -514,7 +549,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.26,
+   "impacto": 1.24,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -529,7 +564,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.89,
+   "impacto": 1.85,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -545,7 +580,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.65,
+   "impacto": 2.6,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -562,7 +597,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.89,
+   "impacto": 1.85,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -578,7 +613,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.88,
+   "impacto": 1.85,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -594,7 +629,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.26,
+   "impacto": 1.23,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -609,7 +644,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.13,
+   "impacto": 4.05,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -626,11 +661,11 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 1.74,
+   "impacto": 1.71,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -642,12 +677,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 2.61,
-   "cobertura": 2,
+   "impacto": 1.71,
+   "cobertura": 1,
    "motivos": [
-    "tema coberto por 2 veículos",
     "palavras de alto impacto: bitcoin",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -659,27 +693,11 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 1.73,
+   "impacto": 1.7,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
-    "publicada há 4 h"
-   ]
-  },
-  {
-   "titulo": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera - Valor Econômico",
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
-   "data": "2026-12-09T23:34+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 3.2,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: copom, dólar",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -691,11 +709,11 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 1.84,
+   "impacto": 1.81,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -707,11 +725,11 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.46,
+   "impacto": 2.41,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -723,11 +741,11 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.46,
+   "impacto": 2.41,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -739,12 +757,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 6.26,
+   "impacto": 6.15,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: selic, copom",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -756,12 +774,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 6.26,
+   "impacto": 6.15,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: selic, copom",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -774,12 +792,12 @@
     "moedas",
     "exterior"
    ],
-   "impacto": 4.79,
+   "impacto": 4.71,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: fed, dólar",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -791,7 +809,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 8.46,
+   "impacto": 8.31,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -809,7 +827,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.57,
+   "impacto": 2.52,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -826,7 +844,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.57,
+   "impacto": 2.52,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -843,7 +861,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.7,
+   "impacto": 1.67,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
@@ -859,7 +877,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 6.07,
+   "impacto": 5.96,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros, fed",
@@ -876,7 +894,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 3.4,
+   "impacto": 3.34,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
@@ -893,7 +911,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.81,
+   "impacto": 1.78,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -909,13 +927,13 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 11.1,
+   "impacto": 10.91,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
     "palavras de alto impacto: copom, dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -927,11 +945,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.17,
+   "impacto": 2.13,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: juros",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -943,11 +961,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.8,
+   "impacto": 1.77,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -959,12 +977,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.08,
+   "impacto": 4.01,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -976,28 +994,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.19,
+   "impacto": 1.17,
    "cobertura": 1,
    "motivos": [
-    "publicada há 5 h"
-   ]
-  },
-  {
-   "titulo": "Bitcoin avança quase 8% e volta a superar US$ 50 mil com alívio de temores - Bloomberg Línea Brasil",
-   "fonte": "Bloomberg Línea Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTQ0MnFJemNHR2xLUDdGYTVLMmVneE55bkhWZ1ZEa1lNOFJGYjdSUGljOVlFb3FEajZvZnBfWXVsZk1SYU5ZTjdxMzF2a1I3UFIxZldLcDg4U1oyejlxbVpIbTJJVmxhWGhWV29WRHk1cmo5cmNCNUNhV3dMeExSZFdFZmVZRm9LdE5uNERlTFdUWTJnOUJfczR2bnROaTFINllPZEZtSEhqbFlsNDJxdzBuZVZET0FoZm9fWDY5TnBvNXdrNFhUTNIB3AFBVV95cUxPNVk3V1JkT183UkZLU1JMZnNzWDJ6c3c3aWZ2VUhFYXZzQ09yRHBORDFqQlF1R0V4d0dzX2hhRGhrUWM0NE5RVlJvYThyTVZzNzhjOUNtUU5ES1lYUThFdGhHbm5UUGdSX3hQQjI0bHBqTFByZ2JnTVFjM1JscUxfWTAyTUQyUmZDVWlmSlZjSDhuemdkdGo1aGlvV3pXNWxMZW9LNXVJa1ZQNzU2WmlvS2Q2TkNGOGZTZjFJakZ4M3hITTNJUV9KYndkdXo0N3JCX0JtSmRmdlgwU3l0?oc=5",
-   "data": "2026-12-09T22:38+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 6.08,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "palavras de alto impacto: bitcoin",
-    "sentimento positivo (+1.00)",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   }
  ]
