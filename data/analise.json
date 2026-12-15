@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-15T15:59:10+00:00",
+ "atualizado": "2026-12-15T17:38:48+00:00",
  "regime_atual": "queda",
  "indicadores": {
-  "retorno_20d": -3.3,
+  "retorno_20d": -3.6,
   "vol_20d": 27.0,
-  "vs_media200": -8.9
+  "vs_media200": -9.1
  },
  "serie": [
   {
@@ -604,7 +604,7 @@
   },
   {
    "data": "2026-12-15",
-   "fechamento": 163714,
+   "fechamento": 163242,
    "regime": "queda"
   }
  ],
