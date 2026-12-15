@@ -1,17 +1,12 @@
 {
- "atualizado": "2026-12-15T10:35:50+00:00",
+ "atualizado": "2026-12-15T15:59:10+00:00",
  "regime_atual": "queda",
  "indicadores": {
-  "retorno_20d": -5.2,
-  "vol_20d": 27.6,
-  "vs_media200": -9.0
+  "retorno_20d": -3.3,
+  "vol_20d": 27.0,
+  "vs_media200": -8.9
  },
  "serie": [
-  {
-   "data": "2026-06-24",
-   "fechamento": 170507,
-   "regime": "lateral"
-  },
   {
    "data": "2026-06-25",
    "fechamento": 171990,
@@ -605,6 +600,11 @@
   {
    "data": "2026-12-14",
    "fechamento": 163550,
+   "regime": "queda"
+  },
+  {
+   "data": "2026-12-15",
+   "fechamento": 163714,
    "regime": "queda"
   }
  ],
