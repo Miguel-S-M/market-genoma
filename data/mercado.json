@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T02:51:10+00:00",
+ "atualizado": "2026-12-20T11:23:18+00:00",
  "ibovespa": {
   "ticker": "IBOV",
   "preco": 165061.0,
@@ -606,7 +606,7 @@
   }
  ],
  "macro": {
-  "selic_meta": null,
-  "dolar": null
+  "selic_meta": 13.75,
+  "dolar": 5.6807
  }
 }
