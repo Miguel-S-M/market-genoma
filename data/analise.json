@@ -1,17 +1,12 @@
 {
- "atualizado": "2026-12-22T04:52:14+00:00",
+ "atualizado": "2026-12-22T19:49:40+00:00",
  "regime_atual": "lateral",
  "indicadores": {
-  "retorno_20d": 1.6,
-  "vol_20d": 27.1,
-  "vs_media200": -6.6
+  "retorno_20d": 0.8,
+  "vol_20d": 27.4,
+  "vs_media200": -7.6
  },
  "serie": [
-  {
-   "data": "2026-07-01",
-   "fechamento": 171689,
-   "regime": "lateral"
-  },
   {
    "data": "2026-07-02",
    "fechamento": 172788,
@@ -605,6 +600,11 @@
   {
    "data": "2026-12-21",
    "fechamento": 167388,
+   "regime": "lateral"
+  },
+  {
+   "data": "2026-12-22",
+   "fechamento": 165475,
    "regime": "lateral"
   }
  ],
