@@ -1,35 +1,119 @@
 {
- "atualizado": "2026-12-22T23:14:48+00:00",
+ "atualizado": "2026-12-23T00:11:49+00:00",
  "destaque": {
-  "titulo": "Wall Street fecha em queda após restrições ao setor de chips - TradingView",
+  "titulo": "Ibovespa cai, contaminado por Wall Street, e dólar fecha estável com exterior e inflação no foco - TradingView",
   "fonte": "TradingView",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCYmduQmZaWlRubG12VE9vendaZkFxUkZ5VXVDbExpWlBtbG9OTDRROE8waFdMYlBTVGZfNmcwdnE3V0ZyamFMVUtXM0xXdE5FeHdzaXZCY3R5Y0QxakEyekJB?oc=5",
-  "data": "2026-12-22T23:04+00:00",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Cb0JsMmx1NjM2d3labmFGNDVQRUZIbmgyblBUTEZXdEhwSFF4T09scXQyQW9tOU5SQzdtcmVGRGxxNGdYWHpKTEprTWlhZHhiaGd4d1BnVGJ5V1pleDc3aThkZkljclJieHF3c1BKNWplaFZLd3RN?oc=5",
+  "data": "2026-12-22T23:29+00:00",
   "sentimento": -1.0,
   "classes": [
+   "moedas",
    "exterior"
   ],
-  "impacto": 8.91,
-  "cobertura": 3,
+  "impacto": 9.1,
+  "cobertura": 2,
   "motivos": [
-   "tema coberto por 3 veículos",
+   "tema coberto por 2 veículos",
+   "palavras de alto impacto: inflação, dólar",
    "sentimento negativo (-1.00)",
    "publicada há menos de 1 h"
   ]
  },
  "itens": [
   {
-   "titulo": "Paribu suspende saques após incidente de segurança em hot wallet - cointelegraph.com.br",
-   "fonte": "cointelegraph.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWh2SnF6LVl3OFVqUjNBLWN0dkUyUEJlcjR4Wmc0VnRwSHRBcUY1aTJNY2EwOGJVbWY5aWRHdDVaNktUWHFObHZCZ0lwXzhWTmpDM1hVRVJwdlpBdkFwcC1DdDNYN0YtdFZLTnVFeEdjWjlkSkljR2s3cHdVc1U1ODEzczMtYjRxcTluZ214YXRvWjhoaWV2Ml80cGplWGRxT0E?oc=5",
-   "data": "2026-12-22T23:14+00:00",
+   "titulo": "Lotofácil hoje, concurso 3861: confira o resultado sorteado nesta 3ª feira (22)",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3861-confira-o-resultado-sorteado-nesta-3a-feira-22/",
+   "data": "2026-12-23T00:07+00:00",
    "sentimento": 0.0,
    "classes": [
     "acoes"
    ],
-   "impacto": 1.5,
+   "impacto": 1.49,
    "cobertura": 1,
    "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin sobe mais de 7% e ZCash dispara 30% com novo relatório da Anthropic - Exame",
+   "fonte": "Exame",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1ZwNDY3OUdwQmlTYnRPVkJDb1BDcUI2WTExR2VsMnR6WlBRajFfMk1ycFdjZUtYVTA3QV9HeHk5eUFCSjlvY0pVV3l1SmExQ0lsUlNJY1J5dHRSdjFNTGN0YmRtYmhOUktDNTd2cFgyaXdEV3E0VUxybi1tdnVhNmR1QUtWdEpLOEdVWGlsOHBhNTZNQTZLckhsS3psODkxUDk3NkplQzFUY1hf?oc=5",
+   "data": "2026-12-22T23:45+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 4.98,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
+    "sentimento positivo (+1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Brasil e EUA resolvem impasse diplomático e acertam situação de embaixadores",
+   "fonte": "InfoMoney",
+   "link": "https://www.infomoney.com.br/politica/brasil-e-eua-resolvem-impasse-diplomatico-e-acertam-situacao-de-embaixadores/",
+   "data": "2026-12-22T23:42+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.46,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Ibovespa cai, contaminado por Wall Street, e dólar fecha estável com exterior e inflação no foco - TradingView",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Cb0JsMmx1NjM2d3labmFGNDVQRUZIbmgyblBUTEZXdEhwSFF4T09scXQyQW9tOU5SQzdtcmVGRGxxNGdYWHpKTEprTWlhZHhiaGd4d1BnVGJ5V1pleDc3aThkZkljclJieHF3c1BKNWplaFZLd3RN?oc=5",
+   "data": "2026-12-22T23:29+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "moedas",
+    "exterior"
+   ],
+   "impacto": 9.1,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "palavras de alto impacto: inflação, dólar",
+    "sentimento negativo (-1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "DAY TRADE 23/12/2026 | Abertura de mercado e minicontratos - XP",
+   "fonte": "XP",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeGpILTdVdG9xM2p3dnk1RXdiNTFfcXZkc2FUdG10T3d6VHhyYkNaVkhJMTB5OG5sUkFQcmZ5STRNSG1tNVFtQnExb3N5eVBLR3g2c1M3Z1llbVFoMnJ1SW1ocXZWZ2loN29JLWFVRjhKOU1VRTBFWFRVS0IzcUJuNnhHTG02bkJyU2NIbVU4N1IwVjhodFlYTDdTNHRRYkx5SlBMdEZaWjFJMXJJcUdsOHM3cw?oc=5",
+   "data": "2026-12-22T23:25+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 1.44,
+   "cobertura": 1,
+   "motivos": [
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "Corretora de criptomoedas Paribu interrompe saques após incidente em hot wallet - Cointelegraph Brasil",
+   "fonte": "Cointelegraph Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWh2SnF6LVl3OFVqUjNBLWN0dkUyUEJlcjR4Wmc0VnRwSHRBcUY1aTJNY2EwOGJVbWY5aWRHdDVaNktUWHFObHZCZ0lwXzhWTmpDM1hVRVJwdlpBdkFwcC1DdDNYN0YtdFZLTnVFeEdjWjlkSkljR2s3cHdVc1U1ODEzczMtYjRxcTluZ214YXRvWjhoaWV2Ml80cGplWGRxT0E?oc=5",
+   "data": "2026-12-22T23:14+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 2.14,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
     "publicada há menos de 1 h"
    ]
   },
@@ -42,12 +126,12 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 8.91,
+   "impacto": 8.48,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -59,12 +143,12 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 6.68,
-   "cobertura": 2,
+   "impacto": 8.48,
+   "cobertura": 3,
    "motivos": [
-    "tema coberto por 2 veículos",
+    "tema coberto por 3 veículos",
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -76,11 +160,27 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.23,
+   "impacto": 2.12,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Corretora de criptomoedas Paribu interrompe saques após incidente em hot wallet - TradingView",
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YN25pUU03ZEFTS2ZzVEJoRmt2MGpoYUo3bUxSTHRhaENwTlR1V3h1Snp4LW1jWHVCSk4yOTJvd3E4em4wZ0pJd1pBVXYzVWR4WURLWU5RZldwMkZrZ2FRVjV0SUM3QUFQNmlRSXNUYw?oc=5",
+   "data": "2026-12-22T23:02+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 2.12,
+   "cobertura": 2,
+   "motivos": [
+    "tema coberto por 2 veículos",
+    "publicada há 1 h"
    ]
   },
   {
@@ -92,11 +192,11 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 3.26,
+   "impacto": 3.1,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: inflação, dólar",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -108,12 +208,28 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 5.03,
+   "impacto": 4.79,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
+   ]
+  },
+  {
+   "titulo": "Bitcoin (BTC): investidores enfrentam medo extremo, mas preço reage - Acionista.com.br",
+   "fonte": "Acionista.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjFSXzBBOExKcEdlYkNhVEhzRm9NZXhDa1I3clhja2p5dUx4V09MOGJaX3p6X095MlZIbXJ3OUFVazdzcVVHY1hKMXFSR3c4RzV1T3dPY3I5dGtKZ0FkNks4N1Q0cFBZTFBmZGtJQ0luaVRiSjhmVWlRcFdJOXJDZVQzbGRoLTZaN3RmSUxDNGdVeG8?oc=5",
+   "data": "2026-12-22T22:55+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "cripto"
+   ],
+   "impacto": 1.96,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: bitcoin",
+    "publicada há 1 h"
    ]
   },
   {
@@ -125,11 +241,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 4.4,
+   "impacto": 4.2,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -141,11 +257,11 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 4.38,
+   "impacto": 4.18,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -157,10 +273,10 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 1.46,
+   "impacto": 1.39,
    "cobertura": 1,
    "motivos": [
-    "publicada há menos de 1 h"
+    "publicada há 1 h"
    ]
   },
   {
@@ -172,12 +288,12 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 4.93,
+   "impacto": 4.7,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
     "sentimento positivo (+1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -190,12 +306,12 @@
     "cripto",
     "moedas"
    ],
-   "impacto": 4.92,
+   "impacto": 4.69,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
     "sentimento positivo (+1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -207,12 +323,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 5.49,
+   "impacto": 5.24,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: recorde",
     "sentimento positivo (+1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -224,11 +340,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.59,
+   "impacto": 2.48,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: banco central",
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -240,10 +356,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.44,
+   "impacto": 1.38,
    "cobertura": 1,
    "motivos": [
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -255,11 +371,11 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 4.31,
+   "impacto": 4.12,
    "cobertura": 1,
    "motivos": [
     "sentimento positivo (+1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -271,10 +387,10 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.43,
+   "impacto": 1.37,
    "cobertura": 1,
    "motivos": [
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -286,10 +402,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.43,
+   "impacto": 1.37,
    "cobertura": 1,
    "motivos": [
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -301,12 +417,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.86,
+   "impacto": 4.64,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -318,31 +434,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 7.28,
-   "cobertura": 2,
+   "impacto": 4.64,
+   "cobertura": 1,
    "motivos": [
-    "tema coberto por 2 veículos",
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há menos de 1 h"
-   ]
-  },
-  {
-   "titulo": "Dólar fecha a R$ 5,65 e Bolsa brasileira cai 0,86% - TV Pampa",
-   "fonte": "TV Pampa",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FbXFXNGlISG1EOVlaOFhKUlFJeWRycW1Yb3laalFVTWJEeDFRNGtMZGVyRTJRa0RQaHgxTkdpZXFtRHd1anozQVUtSFpzNmVHMVExdkwtUXRrTkhCdW5YRmFKYjNaRVBaSzByY29icU8wTS1oaFZPUFZDb1BucTg?oc=5",
-   "data": "2026-12-22T22:12+00:00",
-   "sentimento": -1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 7.24,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "palavras de alto impacto: dólar",
-    "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -354,12 +451,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.83,
+   "impacto": 4.61,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -371,27 +468,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.42,
+   "impacto": 1.35,
    "cobertura": 1,
    "motivos": [
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "Bitcoin salta para US$ 48 mil enquanto Claude, da Anthropic, elogia melhorias na criptografia - CoinDesk",
-   "fonte": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQkhZOE5rTkRsc0dXQkZ5bmhQTVBfcXpMU0dmSjJScWNoZGVaaUY3RDUtNkJqWi1vZW1SeFRMYVZJTE9ZdGNsdTdCcWlmeWlfWXNZWnVUVk5YaFc3UnlSRXBLa05pYUYwLUdmODFVV2lVLVN1RmEtU0Z2OGxHYXlrbzZuQkVNUm1iT3dzR21yVlJhQUZGaThnQ1d1WkJCSENNZzFXaGZTOVFrN3hPMTg0bmlwSVVHVUE1Vl95WWU0WlI0ZnNkbk9WQWNMb0tLWTVzdFItODJXN1RLSzhKNTNJ?oc=5",
-   "data": "2026-12-22T22:08+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 4.81,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: bitcoin",
-    "sentimento positivo (+1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -403,11 +483,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 4.23,
+   "impacto": 4.04,
    "cobertura": 1,
    "motivos": [
     "sentimento positivo (+1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -419,11 +499,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.97,
+   "impacto": 1.88,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -435,12 +515,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 6.32,
+   "impacto": 6.04,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -452,10 +532,27 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.4,
+   "impacto": 1.34,
    "cobertura": 1,
    "motivos": [
-    "publicada há 1 h"
+    "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "Ibovespa fecha em queda contaminado por Wall Street - Forbes Brasil",
+   "fonte": "Forbes Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOenhPdnF2a0NtWUlpVTVMbWZOVEJIVW1CQzBvRE00T01PZk1TUS1SY3VWeUtjNFlDRFJKUXVFcm5vN1UxMFpBdnlfUE5BVE96RWYwcXAteTkxMkFRbnpVWEJveWFKdm00RzZxT3FoR2RNOHZGaGlTem9FRXJJam5IVE9ybXItSklRYWN3aWtxNll3Zw?oc=5",
+   "data": "2026-12-22T21:58+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "exterior"
+   ],
+   "impacto": 8.06,
+   "cobertura": 3,
+   "motivos": [
+    "tema coberto por 3 veículos",
+    "sentimento negativo (-1.00)",
+    "publicada há 2 h"
    ]
   },
   {
@@ -467,11 +564,11 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.11,
+   "impacto": 2.01,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -483,10 +580,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.4,
+   "impacto": 1.34,
    "cobertura": 1,
    "motivos": [
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -498,11 +595,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 4.2,
+   "impacto": 4.02,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -514,11 +611,11 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 4.2,
+   "impacto": 4.02,
    "cobertura": 1,
    "motivos": [
     "sentimento positivo (+1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -530,11 +627,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.95,
+   "impacto": 1.87,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: petrobras",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -546,12 +643,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.93,
+   "impacto": 2.81,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: dólar",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -563,29 +660,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.93,
+   "impacto": 2.81,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: dólar",
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "Dólar à vista recua após notícia sobre possível nome para a Fazenda - Tribuna do Agreste",
-   "fonte": "Tribuna do Agreste",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1hhR28xS09jdTI1SWhOdlZLVUZCemttSXdpbGpFZEZBblNpVVJWYXg5RGlMMlVFRXA2UlFyMWlyRmViNXBxclhMUHRZdExWNU9lemNHSUhlVVRJYlhJOEZ6Ql9kOXNPWFkwVXVGbzRrRlZoZEVfSk1Bam1NQjI4elBud1VVSTVabFM2c1lPNExCV0RZbG44RVVQVG1memJ4dWw1U3pQNFlWRDRjLXZwU2tudGUwZ2l2OGlIYjVNU2FiUTktZUhB?oc=5",
-   "data": "2026-12-22T21:51+00:00",
-   "sentimento": -1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 4.75,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: dólar",
-    "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -597,12 +677,12 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 5.3,
+   "impacto": 5.08,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: petróleo",
     "sentimento positivo (+1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -614,10 +694,10 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 1.39,
+   "impacto": 1.34,
    "cobertura": 1,
    "motivos": [
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -629,26 +709,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.39,
+   "impacto": 1.33,
    "cobertura": 1,
    "motivos": [
-    "publicada há 1 h"
-   ]
-  },
-  {
-   "titulo": "Ursos de 2026: BBAS3, Bitcoin e Flávio Bolsonaro - ativovirtual.com.br",
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdHZCOUp0MDcwS3p4SlVMU0pMMGh1RTNFSEpsSjFvb1VHYmNTNHNBWWxRT3NBV0hZTGt2aUZIMmN0cF9wbkg5THl5U3NXU1hVTF9ralJOV1FETER3bGF0RENFZG1Kbzg2UW0zMG9jNGtlS1AtWkFGN1NDZXNJTVFsbGUyWEZxeC1LSzJVb19fNjJKUWwxRDZQdw?oc=5",
-   "data": "2026-12-22T21:47+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 1.95,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: bitcoin",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -660,12 +724,12 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 5.29,
+   "impacto": 5.06,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: petróleo",
     "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -677,12 +741,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 6.26,
+   "impacto": 5.99,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -694,10 +758,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.38,
+   "impacto": 1.33,
    "cobertura": 1,
    "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -709,27 +773,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 5.26,
+   "impacto": 5.04,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar, vale",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Celulares feitos para durar menos? O que muda com projeto aprovado no Congresso",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/politica/celulares-feitos-para-durar-menos-o-que-muda-com-projeto-aprovado-no-congresso/",
-   "data": "2026-12-22T21:38+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "acoes"
-   ],
-   "impacto": 1.38,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -741,12 +790,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.7,
+   "impacto": 4.5,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -758,10 +807,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.38,
+   "impacto": 1.32,
    "cobertura": 1,
    "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -773,10 +822,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.38,
+   "impacto": 1.32,
    "cobertura": 1,
    "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -788,12 +837,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 5.78,
+   "impacto": 5.54,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: ipca, dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -805,11 +854,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.75,
+   "impacto": 2.64,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -821,12 +870,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 8.25,
+   "impacto": 7.91,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -838,11 +887,11 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.75,
+   "impacto": 2.64,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -854,10 +903,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.38,
+   "impacto": 1.32,
    "cobertura": 1,
    "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -869,12 +918,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 6.18,
+   "impacto": 5.93,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "sentimento positivo (+1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -886,13 +935,13 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 7.01,
+   "impacto": 6.72,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: dólar",
     "sentimento positivo (+1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -904,12 +953,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 5.22,
+   "impacto": 5.0,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: inflação",
     "sentimento positivo (+1.00)",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -921,25 +970,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.37,
+   "impacto": 1.32,
    "cobertura": 1,
    "motivos": [
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
-   "fonte": "InfoMoney",
-   "link": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
-   "data": "2026-12-22T21:30+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 1.37,
-   "cobertura": 1,
-   "motivos": [
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   },
   {
@@ -951,45 +985,12 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.67,
+   "impacto": 4.48,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento negativo (-1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Ibovespa fecha com baixa, após quatro sessões de altas; dólar fica negativo - InfoMoney",
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbHJ0dUIzVkxVTzVQRFVMaVBlSnpxRmkwMUhjMjJSZ2pDWU5vTkFxcDJMWHg0TV9WMWwwUlM2SzU1M3ZQNDI4WlBzNW9RaUY2SDhoWDJobXBsN2hSZWhvSExORVZaemkwZzVjR3FHY2VEUjB1cHVFLUlmZUJQa2t5aUZ2VGRmV25RQklsSy1CSQ?oc=5",
-   "data": "2026-12-22T21:24+00:00",
-   "sentimento": 1.0,
-   "classes": [
-    "moedas"
-   ],
-   "impacto": 4.65,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: dólar",
-    "sentimento positivo (+1.00)",
-    "publicada há 2 h"
-   ]
-  },
-  {
-   "titulo": "Wall Street fecha em baixa, apesar dos ganhos generalizados nos setores - TradingView",
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pakM3VXp4N2VsQkFqaUo2bk5DMmhnNGUyMVFmc19kWlVSdFZsU0lMTVhQVlFhcGNmOEUteW5QSVk2eTlUS1N4YWxSWmMzUHU2cDIxTWR3TWttOHA0TG1scnF6c2pKeHI3LWo4bERqSDFIRzRkeGFn?oc=5",
-   "data": "2026-12-22T21:22+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "exterior"
-   ],
-   "impacto": 2.05,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "publicada há 2 h"
+    "publicada há 3 h"
    ]
   }
  ]
