@@ -1,17 +1,17 @@
 {
- "atualizado": "2026-12-24T02:24:11+00:00",
+ "atualizado": "2026-12-24T02:25:23+00:00",
  "origem": "noticias.json",
  "metodo": "média de pontuações por palavras-chave; sinal informativo, não previsão",
  "quantidade": 60,
- "media": -0.006,
+ "media": -0.022,
  "por_classe": {
   "cripto": {
-   "quantidade": 6,
-   "media": 0.0
+   "quantidade": 5,
+   "media": -0.2
   },
   "moedas": {
-   "quantidade": 23,
-   "media": -0.304
+   "quantidade": 24,
+   "media": -0.292
   },
   "imobiliario": {
    "quantidade": 6,
