@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-12-25T02:24:12+00:00",
+ "atualizado": "2026-12-25T03:52:30+00:00",
  "origem": "noticias.json",
  "metodo": "média de pontuações por palavras-chave; sinal informativo, não previsão",
  "quantidade": 60,
- "media": 0.25,
+ "media": 0.233,
  "por_classe": {
   "cripto": {
-   "quantidade": 18,
-   "media": 0.0
+   "quantidade": 19,
+   "media": 0.053
   },
   "moedas": {
    "quantidade": 7,
@@ -18,12 +18,12 @@
    "media": 0.0
   },
   "exterior": {
-   "quantidade": 17,
-   "media": 0.706
+   "quantidade": 16,
+   "media": 0.625
   },
   "acoes": {
-   "quantidade": 18,
-   "media": 0.056
+   "quantidade": 19,
+   "media": 0.053
   }
  },
  "sinal": "positivo"
