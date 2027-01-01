@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T02:37:40+00:00",
+ "atualizado": "2027-01-01T02:46:28+00:00",
  "destaque": {
   "titulo": "Wall Street encerra 2026 com quarta queda consecutiva e ganhos anuais moderados - Vero Notícias",
   "fonte": "Vero Notícias",
@@ -9,7 +9,7 @@
   "classes": [
    "exterior"
   ],
-  "impacto": 6.07,
+  "impacto": 6.03,
   "cobertura": 2,
   "motivos": [
    "tema coberto por 2 veículos",
@@ -19,20 +19,35 @@
  },
  "itens": [
   {
-   "titulo": "CXSE3 - Caixa Seguridade - Resultados, Dividendos, Cotação e Indicadores - Investidor10",
-   "fonte": "Investidor10",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qQldoTzFaU05QMVdtV2tmNG5RN21SdGNzR2F2R0NHblZyeHBCR0FLQmVVOGJkZzkxTVAxRnRXLVZJbkxBaHp2S1ZQdE54RTlPNFE?oc=5",
-   "data": "2027-01-01T01:22+00:00",
-   "sentimento": -1.0,
+   "titulo": "Dólar sobe mais de 4% em 2026 e fecha a R$ 5,72 - Drops de Jogos",
+   "fonte": "Drops de Jogos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdmUxek80dWtHaU96SHk2UHVzQzZ6RjRyYjhsVGhIaWVYbl9GdHI1eEY1NHB2WkxDR0Q5Qy1SNGhnV0V6ZWtRUndSZlFPLWl3Zk80WjB1SVFLSkxiRnFtU2tFblVCUE9EZFpBWmY5YmhUX0xqbmk2cG5nUTA1dzlLTTBVN2FqV0ZBVzZiSUNxVQ?oc=5",
+   "data": "2027-01-01T02:39+00:00",
+   "sentimento": 1.0,
+   "classes": [
+    "moedas"
+   ],
+   "impacto": 5.06,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: dólar",
+    "sentimento positivo (+1.00)",
+    "publicada há menos de 1 h"
+   ]
+  },
+  {
+   "titulo": "27 companhias deixam a B3 em 2026; outras quatro preparam saída em 2027 - Tribuna do Sertão",
+   "fonte": "Tribuna do Sertão",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTFzRWJEVXdJVXFhVlhfZTZ4ZTJ6MXEyUi1VRmVpOUJqdTlUSHhlNjhscjFiUWFERzZaN1N0NUZ5ZFFDM1B0d21jc2dYLUE2Uy01aWJDUWpZWE5YMTNZa0xJVDV1WklXQUQxY2E4LVp1dHN0WC0yalBkNEZXQTN3UldOYlpfaGdJY2Ztcm4ybFQ4ZmgxQk9iUVRGQVhCYUtmV1NxM2poeUIwU0tJVHJpOFlpaTBvZEZraTdnaFFqZFNOMUp3NTlqQnN3?oc=5",
+   "data": "2027-01-01T01:00+00:00",
+   "sentimento": 0.0,
    "classes": [
     "acoes"
    ],
-   "impacto": 4.78,
+   "impacto": 1.37,
    "cobertura": 1,
    "motivos": [
-    "palavras de alto impacto: dividendos",
-    "sentimento negativo (-1.00)",
-    "publicada há 1 h"
+    "publicada há 2 h"
    ]
   },
   {
@@ -44,7 +59,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.92,
+   "impacto": 1.9,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
@@ -60,7 +75,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.9,
+   "impacto": 1.89,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
@@ -76,7 +91,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 6.07,
+   "impacto": 6.03,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -93,10 +108,27 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.34,
+   "impacto": 1.33,
    "cobertura": 1,
    "motivos": [
     "publicada há 2 h"
+   ]
+  },
+  {
+   "titulo": "CXSE3 - Caixa Seguridade - Resultados, Dividendos, Cotação e Indicadores - Investidor10",
+   "fonte": "Investidor10",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qQldoTzFaU05QMVdtV2tmNG5RN21SdGNzR2F2R0NHblZyeHBCR0FLQmVVOGJkZzkxTVAxRnRXLVZJbkxBaHp2S1ZQdE54RTlPNFE?oc=5",
+   "data": "2027-01-01T00:11+00:00",
+   "sentimento": -1.0,
+   "classes": [
+    "acoes"
+   ],
+   "impacto": 4.5,
+   "cobertura": 1,
+   "motivos": [
+    "palavras de alto impacto: dividendos",
+    "sentimento negativo (-1.00)",
+    "publicada há 3 h"
    ]
   },
   {
@@ -108,7 +140,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.9,
+   "impacto": 2.88,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: guerra",
@@ -124,7 +156,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.61,
+   "impacto": 2.59,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
@@ -140,7 +172,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.61,
+   "impacto": 2.59,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
@@ -156,7 +188,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.74,
+   "impacto": 2.72,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -173,7 +205,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 4.4,
+   "impacto": 4.37,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
@@ -205,7 +237,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 4.31,
+   "impacto": 4.29,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
@@ -222,7 +254,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 5.58,
+   "impacto": 5.55,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
@@ -239,7 +271,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.3,
+   "impacto": 4.28,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
@@ -256,7 +288,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 2.27,
+   "impacto": 2.25,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: inflação",
@@ -272,7 +304,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 1.88,
+   "impacto": 1.87,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -288,7 +320,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.26,
+   "impacto": 1.25,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -303,11 +335,28 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.27,
+   "impacto": 4.25,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
     "sentimento positivo (+1.00)",
+    "publicada há 4 h"
+   ]
+  },
+  {
+   "titulo": "Wall Street com saldo positivo num ano marcado pela guerra e pela IA - Notícias ao Minuto",
+   "fonte": "Notícias ao Minuto",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVW5FVXF4UzdXT1N2OVk0WHFrVjlFVmsxc210cUVZME1UT1BUM0luYUxxekQ5QkxMY05JVUJxaERvOXBnZTdmYTJQcHE2M1N0aGhyWHczdEJuZjhKNDBpcE5oZGpVNXBQd2lFLXIxQ21ibEQyRkxWeGN4WktWbllzZWphLWFGWVVFa0RFNWNkOW9mREhYRnUxMkVzQkRyYVY2b29oNXV2SkNDTUdwQ2w1YWV4YWxRTnFWZ1E?oc=5",
+   "data": "2026-12-31T22:39+00:00",
+   "sentimento": 0.0,
+   "classes": [
+    "exterior"
+   ],
+   "impacto": 5.47,
+   "cobertura": 3,
+   "motivos": [
+    "tema coberto por 3 veículos",
+    "palavras de alto impacto: guerra",
     "publicada há 4 h"
    ]
   },
@@ -320,7 +369,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 5.5,
+   "impacto": 5.47,
    "cobertura": 3,
    "motivos": [
     "tema coberto por 3 veículos",
@@ -337,7 +386,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.25,
+   "impacto": 1.24,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -352,7 +401,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 1.25,
+   "impacto": 1.24,
    "cobertura": 1,
    "motivos": [
     "publicada há 4 h"
@@ -367,7 +416,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 4.23,
+   "impacto": 4.21,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
@@ -384,11 +433,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 3.7,
+   "impacto": 3.68,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -400,11 +449,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.72,
+   "impacto": 1.71,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -416,10 +465,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.23,
+   "impacto": 1.22,
    "cobertura": 1,
    "motivos": [
-    "publicada há 4 h"
+    "publicada há 5 h"
    ]
   },
   {
@@ -431,7 +480,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.23,
+   "impacto": 1.22,
    "cobertura": 1,
    "motivos": [
     "publicada há 5 h"
@@ -446,7 +495,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 3.68,
+   "impacto": 3.66,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
@@ -462,7 +511,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.57,
+   "impacto": 2.55,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -494,7 +543,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 4.12,
+   "impacto": 4.1,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
@@ -511,7 +560,7 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 1.69,
+   "impacto": 1.68,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dividendos",
@@ -527,7 +576,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 5.07,
+   "impacto": 5.05,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: tarifa, bitcoin",
@@ -574,7 +623,7 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 5.41,
+   "impacto": 5.38,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -591,7 +640,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 1.79,
+   "impacto": 1.78,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -607,27 +656,10 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 3.58,
+   "impacto": 3.57,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
-    "publicada há 5 h"
-   ]
-  },
-  {
-   "titulo": "Wall Street com saldo positivo em 2026 num ano marcado pela guerra e pela IA - Executive Digest",
-   "fonte": "Executive Digest",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbVhiZjhVdG9VcGpEbXpOZzRXb21QcThlcmlLRnlCQVBTN2FPLWhPc1VkLXFyU3VxNFRPYkJFMnpwaVlCX09kN09wX3NGVUpINllzSXZHbUZKN05fejJ1V05TcXFMaXNiQ0xRMmhRMERFbUxXek0xczVUR2hLNGZYTE5od0xtSWNYeXVva3E0eld0Yk1qQUdIXy1hc0FLV2RlUDdjMzJKS004UHRYTFE?oc=5",
-   "data": "2026-12-31T21:19+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "exterior"
-   ],
-   "impacto": 5.25,
-   "cobertura": 3,
-   "motivos": [
-    "tema coberto por 3 veículos",
-    "palavras de alto impacto: guerra",
     "publicada há 5 h"
    ]
   },
@@ -640,7 +672,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 3.58,
+   "impacto": 3.56,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
@@ -656,11 +688,11 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.67,
+   "impacto": 1.66,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -672,11 +704,11 @@
    "classes": [
     "moedas"
    ],
-   "impacto": 1.67,
+   "impacto": 1.66,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -688,11 +720,11 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 1.79,
+   "impacto": 1.78,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -704,12 +736,12 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 2.49,
+   "impacto": 2.48,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
     "palavras de alto impacto: dividendos",
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -721,10 +753,10 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 1.19,
+   "impacto": 1.18,
    "cobertura": 1,
    "motivos": [
-    "publicada há 5 h"
+    "publicada há 6 h"
    ]
   },
   {
@@ -736,7 +768,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 6.03,
+   "impacto": 6.0,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -754,10 +786,9 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 1.77,
-   "cobertura": 2,
+   "impacto": 1.18,
+   "cobertura": 1,
    "motivos": [
-    "tema coberto por 2 veículos",
     "publicada há 6 h"
    ]
   },
@@ -770,7 +801,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 3.54,
+   "impacto": 3.53,
    "cobertura": 1,
    "motivos": [
     "sentimento positivo (+1.00)",
@@ -817,7 +848,7 @@
     "moedas",
     "exterior"
    ],
-   "impacto": 2.41,
+   "impacto": 2.4,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dólar",
@@ -834,7 +865,7 @@
    "classes": [
     "acoes"
    ],
-   "impacto": 3.5,
+   "impacto": 3.48,
    "cobertura": 1,
    "motivos": [
     "sentimento positivo (+1.00)",
@@ -850,7 +881,7 @@
    "classes": [
     "imobiliario"
    ],
-   "impacto": 3.48,
+   "impacto": 3.46,
    "cobertura": 1,
    "motivos": [
     "sentimento negativo (-1.00)",
@@ -866,7 +897,7 @@
    "classes": [
     "exterior"
    ],
-   "impacto": 2.55,
+   "impacto": 2.54,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: guerra",
@@ -882,7 +913,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 2.42,
+   "impacto": 2.41,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -899,7 +930,7 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 2.42,
+   "impacto": 2.41,
    "cobertura": 2,
    "motivos": [
     "tema coberto por 2 veículos",
@@ -920,7 +951,7 @@
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
-    "publicada há 6 h"
+    "publicada há 7 h"
    ]
   },
   {
@@ -932,12 +963,12 @@
    "classes": [
     "cripto"
    ],
-   "impacto": 3.91,
+   "impacto": 3.89,
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: bitcoin",
     "sentimento negativo (-1.00)",
-    "publicada há 6 h"
+    "publicada há 7 h"
    ]
   },
   {
@@ -953,39 +984,6 @@
    "cobertura": 1,
    "motivos": [
     "palavras de alto impacto: dividendos",
-    "publicada há 7 h"
-   ]
-  },
-  {
-   "titulo": "Retrospectiva 2026: 10 eventos que impactaram o mercado de Bitcoin e criptomoedas no Brasil em 2026 - BitNotícias",
-   "fonte": "BitNotícias",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZUlKd3VBVktVZ1BNaDEyUVM0djJLMDhCUE9paFZxNmFLbHpfdF9wZFBqVFlWNjRnRUYzR0oyUEVoSW9NazJjWmZmcEIyUmVuV1FPZDMtbGRxR3pMY2hIWEVJQW42VzZCR1lVbmVQdmFqVWtuUTQ0UFVvbzF5cU9LaFBORDlhUnZJanc?oc=5",
-   "data": "2026-12-31T20:00+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 2.4,
-   "cobertura": 2,
-   "motivos": [
-    "tema coberto por 2 veículos",
-    "palavras de alto impacto: bitcoin",
-    "publicada há 7 h"
-   ]
-  },
-  {
-   "titulo": "Carteira de Bitcoin Bither encerrará atividades em 1º de janeiro, citando limitações do SPV - CoinMarketCap",
-   "fonte": "CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNWNXNndhZzZtSDMxdFdBMG96aHFqaHVFQ2hZWnZ0UVZpcGFpQ2Rsa1l5amEwX0o5MUJmSnRnOTNtd0J6Rl9DanUxUE9WajBMNDExMXZsbm1mZXVnQmNpRFZmeG5NMzc2Qmk3OFB6TmFVNEYxRWptWUxtUmhRX1hYQmowbkZlanJMRFZBNnlFYzFHRElu?oc=5",
-   "data": "2026-12-31T20:00+00:00",
-   "sentimento": 0.0,
-   "classes": [
-    "cripto"
-   ],
-   "impacto": 1.6,
-   "cobertura": 1,
-   "motivos": [
-    "palavras de alto impacto: bitcoin",
     "publicada há 7 h"
    ]
   }
