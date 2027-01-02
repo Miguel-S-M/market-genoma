@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T01:42:34+00:00",
+ "atualizado": "2027-01-02T02:36:31+00:00",
  "origem": "noticias.json",
  "metodo": "média de pontuações por palavras-chave; sinal informativo, não previsão",
  "quantidade": 60,
@@ -10,8 +10,8 @@
    "media": -0.444
   },
   "moedas": {
-   "quantidade": 11,
-   "media": 0.061
+   "quantidade": 14,
+   "media": 0.048
   },
   "imobiliario": {
    "quantidade": 6,
@@ -22,7 +22,7 @@
    "media": -0.166
   },
   "acoes": {
-   "quantidade": 19,
+   "quantidade": 17,
    "media": 0.0
   }
  },
